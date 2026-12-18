@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#101312">
-<meta name="description" content="从山脚到瞭望台，雷洋的多路线森林关卡原型与设计说明。">
+<meta name="description" content="雷洋的开放式森林关卡原型，包含地形引导、多路线布局与任务设计。">
 <title>FOREST/PATHS | 雷洋 REX</title>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css?v=11"></head>
@@ -25,27 +25,27 @@
   </nav>
 </header>
 <main id="main">
-<section class="detail-hero"><img src="assets/forest-cover.webp" alt="FOREST/PATHS 项目封面" fetchpriority="high"><div class="detail-hero-shade"></div><div class="detail-title"><a class="back-link" href="index.html#work">返回作品集</a><span class="project-kind detail-kind">实验 Demo</span><h1>FOREST/PATHS</h1><p>一座山，两条上山路线。玩家在瞭望台上决定先去哪里。</p></div>
+<section class="detail-hero"><img src="assets/forest-cover.webp" alt="FOREST/PATHS 项目封面" fetchpriority="high"><div class="detail-hero-shade"></div><div class="detail-title"><a class="back-link" href="index.html#work">返回作品集</a><span class="project-kind detail-kind">实验 Demo</span><h1>FOREST/PATHS</h1><p>以地形遮挡和收集物为主要引导的开放式探索关卡。</p></div>
 </section>
 <div class="project-spec"><div><span>类型</span>开放式探索关卡</div><div><span>参考作品</span>《塞尔达传说：王国之泪》</div><div><span>分工</span>个人设计练习</div><div><span>设计内容</span>地形布局、任务与路线设计</div></div>
 <div class="detail-layout">
 <aside aria-label="项目章节"><a href="#overview">项目概述</a><a href="#video">演示视频</a><a href="#design">路线与任务设计</a><a href="#gallery">任务流程与草图</a><a href="index.html#contact">联系我</a></aside><div class="detail-body">
-<section id="overview"><h2>山脚为什么看不见终点</h2><p class="lead">这片森林的地形像一层层台阶。我把起点放在山脚，利用坡度和树木挡住远处的高塔。第一段路只需要看清下一个收集物。等玩家走到高处，视野才逐渐打开。这是我在这个原型里尝试的弱引导方式。</p><a class="text-link" href="assets/forest-design.docx" download>下载关卡说明文档</a>
+<section id="overview"><h2>地形布局与弱引导</h2><p class="lead">森林采用阶梯状地形，坡度和树冠控制高塔的可见范围。山脚以收集物提供近距离引导，山腰以高塔和瞭望台标示方向。</p><a class="text-link" href="assets/forest-design.docx" download>下载关卡说明文档</a>
 </section>
-<section id="video"><h2>上山路线演示</h2>
+<section id="video"><h2>双路线实机演示</h2>
 <video controls playsinline preload="none" poster="assets/forest-cover.webp"><source src="assets/forest.mp4" type="video/mp4">你的浏览器不支持视频播放。<a href="assets/forest.mp4">下载视频</a></video><p class="caption">关卡说明视频 · 完整版 02:45</p>
 </section>
 <section id="design"><h2>路线与任务设计</h2>
-<article class="design-section"><h3>第一次看见高塔</h3><p>我把一件收集物放在山路尽头。走到这里，玩家刚好能越过树梢看见全图最高的建筑。接下来的岔路口，近处是瞭望台，中间是怪物营地，远处是终点塔。</p>
+<article class="design-section"><h3>地标与收集物布置</h3><p>山路末端的收集物与高塔首次进入视野的位置重合。岔路口的视野分为三层，近景是瞭望台，中景是怪物营地，远景是终点塔。</p>
 <figure class=""><button class="zoom" data-image="assets/forest-first.webp" data-caption="山脚路径 · 用收集物与地形组织视线" aria-label="放大查看：山脚路径 · 用收集物与地形组织视线"><img src="assets/forest-first.webp" alt="山脚路径 · 用收集物与地形组织视线" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>山脚路径 · 用收集物与地形组织视线</figcaption></figure>
 </article>
-<article class="design-section"><h3>瞭望台能看到什么</h3><p>登上瞭望台，左边能看到民居，中间是营地，右侧道路尽头躺着独眼巨人。装备还不够好时，可以先去民居打听消息，或绕到鱼塘补充体力。</p>
+<article class="design-section"><h3>瞭望台视野与任务分布</h3><p>瞭望台能同时看到民居、怪物营地和独眼巨人。三处分别对应信息收集、常规战斗和首领挑战。附近的鱼塘是额外的体力补给点。</p>
 <figure class=""><button class="zoom" data-image="assets/forest-view.webp" data-caption="瞭望台视野 · 将目标与风险同时呈现" aria-label="放大查看：瞭望台视野 · 将目标与风险同时呈现"><img src="assets/forest-view.webp" alt="瞭望台视野 · 将目标与风险同时呈现" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>瞭望台视野 · 将目标与风险同时呈现</figcaption></figure>
 </article>
-<article class="design-section"><h3>从锁住的武器库到独眼巨人</h3><p>武器库上了锁，屋主又因为附近有怪物而不肯开门。按我设计的任务流程，清理营地后，玩家能拿到钥匙，从武器库取出弓箭。射中独眼巨人的眼睛可以使它倒地，击败它就能取回打开终点塔的道具。</p>
+<article class="design-section"><h3>任务依赖与战斗机制</h3><p>武器库钥匙是清理营地的任务奖励，库内的弓箭对应独眼巨人的眼部弱点。命中弱点可以使其倒地，击败巨人后获得终点塔的开门道具。</p>
 <figure class=""><button class="zoom" data-image="assets/forest-choice.webp" data-caption="任务区域 · NPC、营地与终点的空间关系" aria-label="放大查看：任务区域 · NPC、营地与终点的空间关系"><img src="assets/forest-choice.webp" alt="任务区域 · NPC、营地与终点的空间关系" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>任务区域 · NPC、营地与终点的空间关系</figcaption></figure>
 </article>
-<article class="design-section"><h3>熟悉操作后可以抄近路</h3><p>常规路线安排了巡逻敌人和补给，方便初次游玩的玩家练习战斗与收集。从山脚向左走则能直达瞭望台。两条路线在这里汇合，后续任务保持一致。</p>
+<article class="design-section"><h3>常规路线与捷径</h3><p>常规路线安排了巡逻敌人和沿路补给，适合熟悉战斗与收集操作。山脚左侧的捷径省去这段教学，两条路线在瞭望台汇合，共用后续任务。</p>
 <figure class=""><button class="zoom" data-image="assets/forest-map.webp" data-caption="预期路线 · 地图中的探索顺序" aria-label="放大查看：预期路线 · 地图中的探索顺序"><img src="assets/forest-map.webp" alt="预期路线 · 地图中的探索顺序" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>预期路线 · 地图中的探索顺序</figcaption></figure>
 </article>
 </section>

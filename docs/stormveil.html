@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#101312">
-<meta name="description" content="雷洋 Rex 的史东薇尔城关卡白盒、演示视频与路径图。沿人物路线观察奖励、灯光、电梯和门。">
+<meta name="description" content="雷洋 Rex 用 UE5 还原《艾尔登法环》史东薇尔城，分析路线引导、灯光、奖励布置与跨层捷径。含白盒演示和完整路径图。">
 <title>史东薇尔城 · 白盒拆解 | 雷洋 REX</title>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css?v=11">
@@ -34,7 +34,7 @@
     <div>
       <span class="project-kind">白盒拆解</span>
       <h1>STORMVEIL<span>史东薇尔城</span></h1>
-      <p>我花了约 60 小时搭建《艾尔登法环》史东薇尔城的关卡白盒，还原敌人、拾取物、灯光和交互机关的布置。对照路径图重走这座城时，我特别留意那些要走两次的地方，比如仓库里那扇上了锁的门。</p>
+      <p>我用 UE5 复现了《艾尔登法环》史东薇尔城的关卡结构、敌人配置、拾取物、灯光与机关，耗时约 60 小时。拆解重点是城墙对视野的遮挡、支路奖励的可见性，以及电梯和单向门解锁前后的路线差异。</p>
       <a class="sv-watch" href="https://www.bilibili.com/video/BV1zHWE65E4u/" target="_blank" rel="noopener">在 B 站观看白盒演示</a>
     </div>
     <div>
@@ -47,106 +47,106 @@
   </div>
   <div class="sv-layout">
     <aside class="sv-nav" aria-label="史东薇尔城拆解章节">
-      <a href="#routes">路线引导</a>
-      <a href="#lighting">灯光布置</a>
-      <a href="#rewards">奖励布置</a>
-      <a href="#shortcuts">电梯与开门</a>
+      <a href="#routes">路线与视线引导</a>
+      <a href="#lighting">入口照明</a>
+      <a href="#rewards">支路奖励</a>
+      <a href="#shortcuts">电梯与单向门</a>
       <a href="#plans">路径图与白盒总览</a>
     </aside>
     <div class="sv-article" id="design">
       <section id="routes">
-        <h2>路线引导 · 从城门到仓库</h2>
-        <p>从葛托克的房间出发，走正门可以直达瓮城。我选了沿外墙进城的支路。俯视白盒时，沿山坡到仓库的路线一目了然。切回角色视角，城墙挡住了远处的入口，眼前能看清的只有下一段栈道。</p>
+        <h2>进城路线与视线引导</h2>
+        <p>葛托克房间附近有两条进城路线。正门直通瓮城，侧门支路沿外墙延伸到仓库。我把白盒俯视图和角色视角放在一起对照。俯视图上，山坡、栈道和仓库连成一条清晰的路径。角色视角下，远处的仓库入口被城墙挡住，最近的一段栈道就是方向提示。</p>
         <ol class="sv-trail" aria-label="侧门路线">
           <li>葛托克的小房间</li><li>沿墙小路</li><li>城外山地</li><li>城墙外栈道</li><li>仓库</li>
         </ol>
-        <p>仓库二层的楼梯间上了锁。我沿窄道上到三层，在骑士看守的暗室里拿到钥匙，再折回二层开门，沿楼梯直达四层。钥匙和锁只隔了一层楼。拿到钥匙时，我还记得刚才试过的那扇门，知道该往哪走。</p>
+        <p>仓库内部有一个跨层回环。二层楼梯间的锁门通往四层，钥匙放在三层由骑士看守的暗室里，两处仅隔一段窄道。玩家先接触锁门，找到钥匙时，对门的位置还有印象，折返目标也很明确。</p>
 
         <figure class="sv-shot">
-          <button class="zoom" data-image="assets/storm-rampart.webp" data-caption="沿高处的窄墙转过拐角，下层通路和敌人的位置才一起进入视野。" aria-label="放大查看：沿高处的窄墙转过拐角，下层通路和敌人的位置才一起进入视野。">
-            <img src="assets/storm-rampart.webp" width="2560" height="1440" alt="沿高处的窄墙转过拐角，下层通路和敌人的位置才一起进入视野。" loading="lazy">
+          <button class="zoom" data-image="assets/storm-rampart.webp" data-caption="窄墙转角的视野变化。拐角后可见下层通路与敌人。" aria-label="放大查看 · 窄墙转角的视野变化。拐角后可见下层通路与敌人。">
+            <img src="assets/storm-rampart.webp" width="2560" height="1440" alt="窄墙转角的视野变化。拐角后可见下层通路与敌人。" loading="lazy">
             <span class="zoom-hint">放大原图</span>
           </button>
-          <figcaption><a class="sv-time" href="https://www.bilibili.com/video/BV1zHWE65E4u/?p=1&amp;t=152" target="_blank" rel="noopener" aria-label="在 B 站从剪辑版 02:32 开始观看">剪辑版 02:32</a> 沿高处的窄墙转过拐角，下层通路和敌人的位置才一起进入视野。</figcaption>
+          <figcaption><a class="sv-time" href="https://www.bilibili.com/video/BV1zHWE65E4u/?p=1&amp;t=152" target="_blank" rel="noopener" aria-label="在 B 站从剪辑版 02:32 开始观看">剪辑版 02:32</a> 窄墙转角的视野变化。拐角后可见下层通路与敌人。</figcaption>
         </figure>
       </section>
       <section id="lighting">
-        <h2>灯光布置 · 门框旁的壁灯</h2>
-        <p>门板和墙面的颜色很接近。我在门框右侧布了一盏暖色壁灯，让光落在门边，走廊仍然保持昏暗。从房间另一端看过去，门框的轮廓已经能从背景里分辨出来。</p>
+        <h2>仓库入口的局部照明</h2>
+        <p>仓库门板与墙面颜色接近，远看很容易混在一起。我在门框右侧放了一盏暖色壁灯，把亮区收在门边，保留走廊的暗部。这样在房间另一端也能认出门框。</p>
 
         <figure class="sv-shot">
-          <button class="zoom" data-image="assets/storm-torch-lock.webp" data-caption="壁灯在门框右侧。靠近后，界面提示“需要钥匙才能打开”。" aria-label="放大查看：壁灯在门框右侧。靠近后，界面提示“需要钥匙才能打开”。">
-            <img src="assets/storm-torch-lock.webp" width="2560" height="1440" alt="壁灯在门框右侧。靠近后，界面提示“需要钥匙才能打开”。" loading="lazy">
+          <button class="zoom" data-image="assets/storm-torch-lock.webp" data-caption="门框右侧的暖色壁灯与交互提示“需要钥匙才能打开”。" aria-label="放大查看 · 门框右侧的暖色壁灯与交互提示“需要钥匙才能打开”。">
+            <img src="assets/storm-torch-lock.webp" width="2560" height="1440" alt="门框右侧的暖色壁灯与交互提示“需要钥匙才能打开”。" loading="lazy">
             <span class="zoom-hint">放大原图</span>
           </button>
-          <figcaption><a class="sv-time" href="https://www.bilibili.com/video/BV1zHWE65E4u/?p=1&amp;t=86" target="_blank" rel="noopener" aria-label="在 B 站从剪辑版 01:26 开始观看">剪辑版 01:26</a> 壁灯在门框右侧。靠近后，界面提示“需要钥匙才能打开”。</figcaption>
+          <figcaption><a class="sv-time" href="https://www.bilibili.com/video/BV1zHWE65E4u/?p=1&amp;t=86" target="_blank" rel="noopener" aria-label="在 B 站从剪辑版 01:26 开始观看">剪辑版 01:26</a> 门框右侧的暖色壁灯与交互提示“需要钥匙才能打开”。</figcaption>
         </figure>
-        <p>回看录像时，我把画面停在交互提示出现之前，检查能否只靠明暗对比找到入口。整面墙都照亮，门反而容易淹没在背景里。把亮区收在门边，远处就能辨认方向，走近后再由提示说明开门条件。</p>
+        <p>我用交互提示出现前的录像检查入口的辨识度。远处靠灯光区分门和墙，近处由文字说明开锁条件。照亮整面墙反而会削弱这层明暗对比。</p>
       </section>
       <section id="rewards">
-        <h2>奖励布置 · 屋顶的护符与大厅的宝箱</h2>
-        <p>我比较了两条支路上奖励出现的时机。屋顶的护符藏在攀爬路线尽头，大厅里则能同时看到宝箱和守卫。</p>
+        <h2>支路奖励的布置与可见性</h2>
+        <p>这两条支路的区别在于玩家何时能看见奖励。屋顶护符藏在攀爬路线尽头，接肢大厅的宝箱和守卫则一开始就能同时看见。</p>
         <div class="sv-route-notes">
           <div>
-            <h3>壁炉小屋上方</h3>
-            <p>一根倾斜的残柱搭在两片屋顶之间。顺着它爬上屋面，越过守兵，才能在最高的平台找到护符。最初吸引我绕路的，是那根看起来刚好能走上去的柱子。</p>
+            <h3>壁炉小屋的屋顶护符</h3>
+            <p>连接两片屋顶的残柱向上倾斜，形成一段天然的斜坡。这根柱子是支路入口最明显的线索。守兵占据屋面，护符则放在守兵后方最高的平台上。</p>
           </div>
           <div>
-            <h3>接肢大厅二层</h3>
-            <p>厨房二层露台一侧是单向门，另一侧通往接肢大厅二层。我一眼就能看见高亮的宝箱，接下来要根据守卫的位置，判断从哪边绕过去，什么时候上前开箱。</p>
+            <h3>接肢大厅二层的宝箱</h3>
+            <p>厨房二层露台一侧是单向门，另一侧通往接肢大厅二层。宝箱的高亮效果明确了目标，守卫的位置则影响接近宝箱的路线和开箱时机。</p>
           </div>
         </div>
 
         <figure class="sv-shot">
-          <button class="zoom" data-image="assets/storm-key-pickup.webp" data-caption="白盒演示里的石剑钥匙。白色拾取物和暗墙拉开明暗差，靠近后出现“按 E 拾取”。" aria-label="放大查看：白盒演示里的石剑钥匙。白色拾取物和暗墙拉开明暗差，靠近后出现“按 E 拾取”。">
-            <img src="assets/storm-key-pickup.webp" width="2560" height="1440" alt="白盒演示里的石剑钥匙。白色拾取物和暗墙拉开明暗差，靠近后出现“按 E 拾取”。" loading="lazy">
+          <button class="zoom" data-image="assets/storm-key-pickup.webp" data-caption="石剑钥匙的白色高亮与暗墙形成对比，近距离显示“按 E 拾取”。" aria-label="放大查看 · 石剑钥匙的白色高亮与暗墙形成对比，近距离显示“按 E 拾取”。">
+            <img src="assets/storm-key-pickup.webp" width="2560" height="1440" alt="石剑钥匙的白色高亮与暗墙形成对比，近距离显示“按 E 拾取”。" loading="lazy">
             <span class="zoom-hint">放大原图</span>
           </button>
-          <figcaption><a class="sv-time" href="https://www.bilibili.com/video/BV1zHWE65E4u/?p=1&amp;t=171" target="_blank" rel="noopener" aria-label="在 B 站从剪辑版 02:51 开始观看">剪辑版 02:51</a> 白盒演示里的石剑钥匙。白色拾取物和暗墙拉开明暗差，靠近后出现“按 E 拾取”。</figcaption>
+          <figcaption><a class="sv-time" href="https://www.bilibili.com/video/BV1zHWE65E4u/?p=1&amp;t=171" target="_blank" rel="noopener" aria-label="在 B 站从剪辑版 02:51 开始观看">剪辑版 02:51</a> 石剑钥匙的白色高亮与暗墙形成对比，近距离显示“按 E 拾取”。</figcaption>
         </figure>
       </section>
       <section id="shortcuts">
-        <h2>电梯与开门 · 捷径解锁前后</h2>
-        <h3>从城墙底部回到赐福附近</h3>
-        <p>第一次走这条支线，我从城墙顶部沿外墙逐层下落，经过粪金龟和熔炉骑士，才在塔底解锁电梯。平台升起，熟悉的斜梯出现在左侧，我才认出这里是路径图上的「交通核二层」。</p>
-        <p>电梯让这条只能往下走的支线形成了回环。下次从赐福出发，可以直接乘梯下到塔底，省去沿外墙逐层下落的路。</p>
+        <h2>电梯与单向门的捷径设计</h2>
+        <h3>城墙外侧的垂直回环</h3>
+        <p>城墙外侧的支线由一系列单向落点组成，沿途分布着粪金龟和熔炉骑士。塔底的电梯连接赐福附近的「交通核二层」。我在白盒里保留了这一层左侧的斜梯，作为辨认电梯出口的参照。</p>
+        <p>电梯只能在塔底解锁。首次探索保留完整的下落挑战，解锁后赐福与塔底之间可以双向通行，重试时能省去整段外墙路线。</p>
         <div class="sv-pair">
         <figure class="sv-shot">
-          <button class="zoom" data-image="assets/storm-lift-up.webp" data-caption="乘升降梯回到塔内。左侧斜梯和前方明亮的通道就在这一层。" aria-label="放大查看：乘台上行后抵达交通核。左侧斜梯和前方明亮的通道就在这一层。">
-            <img src="assets/storm-lift-up.webp" width="2560" height="1440" alt="乘台上行后抵达交通核。左侧斜梯和前方明亮的通道就在这一层。" loading="lazy">
+          <button class="zoom" data-image="assets/storm-lift-up.webp" data-caption="交通核二层的电梯出口、左侧斜梯与前方亮廊。" aria-label="放大查看 · 交通核二层的电梯出口、左侧斜梯与前方亮廊。">
+            <img src="assets/storm-lift-up.webp" width="2560" height="1440" alt="交通核二层的电梯出口、左侧斜梯与前方亮廊。" loading="lazy">
             <span class="zoom-hint">放大原图</span>
           </button>
-          <figcaption><a class="sv-time" href="https://www.bilibili.com/video/BV1zHWE65E4u/?p=2&amp;t=416" target="_blank" rel="noopener" aria-label="在 B 站从全程录像 06:56 开始观看">全程录像 06:56</a> 乘台上行后抵达交通核。左侧斜梯和前方明亮的通道就在这一层。</figcaption>
+          <figcaption><a class="sv-time" href="https://www.bilibili.com/video/BV1zHWE65E4u/?p=2&amp;t=416" target="_blank" rel="noopener" aria-label="在 B 站从全程录像 06:56 开始观看">全程录像 06:56</a> 交通核二层的电梯出口、左侧斜梯与前方亮廊。</figcaption>
         </figure>
         <figure class="sv-shot">
-          <button class="zoom" data-image="assets/storm-lift-down.webp" data-caption="拉杆召回平台。人在门外等候，空台从上方降下，停稳后就能进入。" aria-label="放大查看：拉杆召回平台。人在门外等候，空台从上方降下，停稳后就能进入。">
-            <img src="assets/storm-lift-down.webp" width="2560" height="1440" alt="拉杆召回平台。人在门外等候，空台从上方降下，停稳后就能进入。" loading="lazy">
+          <button class="zoom" data-image="assets/storm-lift-down.webp" data-caption="电梯拉杆的召回演示。空台从上方降下，停稳后可进入。" aria-label="放大查看 · 电梯拉杆的召回演示。空台从上方降下，停稳后可进入。">
+            <img src="assets/storm-lift-down.webp" width="2560" height="1440" alt="电梯拉杆的召回演示。空台从上方降下，停稳后可进入。" loading="lazy">
             <span class="zoom-hint">放大原图</span>
           </button>
-          <figcaption><a class="sv-time" href="https://www.bilibili.com/video/BV1zHWE65E4u/?p=2&amp;t=1229" target="_blank" rel="noopener" aria-label="在 B 站从全程录像 20:29 开始观看">全程录像 20:29</a> 拉杆召回平台。人在门外等候，空台从上方降下，停稳后就能进入。</figcaption>
+          <figcaption><a class="sv-time" href="https://www.bilibili.com/video/BV1zHWE65E4u/?p=2&amp;t=1229" target="_blank" rel="noopener" aria-label="在 B 站从全程录像 20:29 开始观看">全程录像 20:29</a> 电梯拉杆的召回演示。空台从上方降下，停稳后可进入。</figcaption>
         </figure></div>
         <h3>单向门的开启条件</h3>
-        <p>厨房二层和下水道入口附近都有单向门。我在路径图上标出能开门的一侧，再到白盒里核对门打开后接回哪段路。如果两侧一开始都能触发，玩家第一次到访就能跳过原本要绕行的区域。</p>
-        <p>我还截取了同一扇拱门开启前后的画面。按下 E 键推开门，角色跨过门槛时，门后的敌人就进入了视野。</p>
+        <p>厨房二层和下水道入口附近各有单向门。我在路径图上标出允许开门的一侧，再用白盒核对交互方向和门后的通路。开门条件一旦设成双向触发，就会在首次探索时提前开放捷径。</p>
+        <p>下面两帧记录了同一扇拱门的交互过程。关闭时门板遮住敌人，按 E 推门后，门槛就是敌人进入视野的位置。</p>
         <div class="sv-pair">
         <figure class="sv-shot">
-          <button class="zoom" data-image="assets/storm-door-prompt.webp" data-caption="门板仍然挡着通路，靠近后出现“按 E 互动”。" aria-label="放大查看：门板仍然挡着通路，靠近后出现“按 E 互动”。">
-            <img src="assets/storm-door-prompt.webp" width="2560" height="1440" alt="门板仍然挡着通路，靠近后出现“按 E 互动”。" loading="lazy">
+          <button class="zoom" data-image="assets/storm-door-prompt.webp" data-caption="拱门关闭状态与“按 E 互动”提示。" aria-label="放大查看 · 拱门关闭状态与“按 E 互动”提示。">
+            <img src="assets/storm-door-prompt.webp" width="2560" height="1440" alt="拱门关闭状态与“按 E 互动”提示。" loading="lazy">
             <span class="zoom-hint">放大原图</span>
           </button>
-          <figcaption><a class="sv-time" href="https://www.bilibili.com/video/BV1zHWE65E4u/?p=1&amp;t=163" target="_blank" rel="noopener" aria-label="在 B 站从剪辑版 02:43 开始观看">剪辑版 02:43</a> 门板仍然挡着通路，靠近后出现“按 E 互动”。</figcaption>
+          <figcaption><a class="sv-time" href="https://www.bilibili.com/video/BV1zHWE65E4u/?p=1&amp;t=163" target="_blank" rel="noopener" aria-label="在 B 站从剪辑版 02:43 开始观看">剪辑版 02:43</a> 拱门关闭状态与“按 E 互动”提示。</figcaption>
         </figure>
         <figure class="sv-shot">
-          <button class="zoom" data-image="assets/storm-door-open.webp" data-caption="门洞敞开，角色跨过门槛，门后的敌人进入视野。" aria-label="放大查看：门洞敞开，角色跨过门槛，门后的敌人进入视野。">
-            <img src="assets/storm-door-open.webp" width="2560" height="1440" alt="门洞敞开，角色跨过门槛，门后的敌人进入视野。" loading="lazy">
+          <button class="zoom" data-image="assets/storm-door-open.webp" data-caption="拱门开启后，门槛处可见前方敌人。" aria-label="放大查看 · 拱门开启后，门槛处可见前方敌人。">
+            <img src="assets/storm-door-open.webp" width="2560" height="1440" alt="拱门开启后，门槛处可见前方敌人。" loading="lazy">
             <span class="zoom-hint">放大原图</span>
           </button>
-          <figcaption><a class="sv-time" href="https://www.bilibili.com/video/BV1zHWE65E4u/?p=1&amp;t=164" target="_blank" rel="noopener" aria-label="在 B 站从剪辑版 02:44 开始观看">剪辑版 02:44</a> 门洞敞开，角色跨过门槛，门后的敌人进入视野。</figcaption>
+          <figcaption><a class="sv-time" href="https://www.bilibili.com/video/BV1zHWE65E4u/?p=1&amp;t=164" target="_blank" rel="noopener" aria-label="在 B 站从剪辑版 02:44 开始观看">剪辑版 02:44</a> 拱门开启后，门槛处可见前方敌人。</figcaption>
         </figure></div>
       </section>
       <section id="plans">
         <h2>路径图与白盒总览</h2>
-        <p>路径图上，我标出了房间之间的通路、单向落点和解锁条件。对照下方的白盒侧视图，可以看出两段在平面上紧挨着的路，实际隔了几层楼。</p>
+        <p>我在路径图中标注了房间之间的通路、单向落点和解锁条件。白盒侧视图补充了楼层关系，平面上相邻的两条通路，实际可能相隔几层。</p>
         <button class="sv-map" id="gallery" data-image="assets/stormveil-flow.png" data-caption="史东薇尔城完整路径流程图" aria-label="放大查看史东薇尔城完整路径流程图">
           <img src="assets/stormveil-flow.webp" alt="" loading="lazy">
           <span><strong>完整路径流程图</strong><small>放大或打开原图查看节点与连线</small></span>
@@ -154,25 +154,25 @@
         </button>
         <div class="sv-pair">
         <figure class="sv-shot">
-          <button class="zoom" data-image="assets/stormveil-overview.webp" data-caption="平面参考与引擎内白盒总览。" aria-label="放大查看：平面参考与引擎内白盒总览。">
+          <button class="zoom" data-image="assets/stormveil-overview.webp" data-caption="平面参考与引擎内白盒总览。" aria-label="放大查看 · 平面参考与引擎内白盒总览。">
             <img src="assets/stormveil-overview.webp" width="1900" height="1033" alt="平面参考与引擎内白盒总览。" loading="lazy">
             <span class="zoom-hint">放大原图</span>
           </button>
           <figcaption>平面参考与引擎内白盒总览。</figcaption>
         </figure>
         <figure class="sv-shot">
-          <button class="zoom" data-image="assets/stormveil-side.webp" data-caption="从另一侧核对城墙、塔楼与屋顶的高低关系。" aria-label="放大查看：从另一侧核对城墙、塔楼与屋顶的高低关系。">
-            <img src="assets/stormveil-side.webp" width="1900" height="1033" alt="从另一侧核对城墙、塔楼与屋顶的高低关系。" loading="lazy">
+          <button class="zoom" data-image="assets/stormveil-side.webp" data-caption="白盒侧视图中的城墙、塔楼与屋顶高差。" aria-label="放大查看 · 白盒侧视图中的城墙、塔楼与屋顶高差。">
+            <img src="assets/stormveil-side.webp" width="1900" height="1033" alt="白盒侧视图中的城墙、塔楼与屋顶高差。" loading="lazy">
             <span class="zoom-hint">放大原图</span>
           </button>
-          <figcaption>从另一侧核对城墙、塔楼与屋顶的高低关系。</figcaption>
+          <figcaption>白盒侧视图中的城墙、塔楼与屋顶高差。</figcaption>
         </figure></div>
       </section>
     </div>
   </div>
 </main>
 
-<a class="next-project" href="forest.html"><span class="micro">下一件作品 · 实验 Demo</span><strong>FOREST/PATHS</strong></a>
+<a class="next-project" href="duskbloods.html"><span class="micro">下一件作品 · 拆解分析</span><strong>THE DUSKBLOODS</strong></a>
 
 <footer><span>© 2026 雷洋 / REX</span><a href="#top">返回顶部</a></footer>
 <dialog id="lightbox" aria-label="图片放大查看"><div class="lightbox-bar"><span id="imageCaption"></span><a id="originalImage" target="_blank" rel="noopener">打开原图</a><button id="closeImage" aria-label="关闭图片">关闭 ×</button></div><div class="lightbox-scroll"><img id="largeImage" alt=""></div></dialog><div class="toast" role="status" aria-live="polite" id="toast"></div>

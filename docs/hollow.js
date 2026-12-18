@@ -64,7 +64,7 @@
       current = index;
       video.pause();
       video.poster = 'hollow-' + control.dataset.clip + '.webp';
-      video.src = 'hollow-' + control.dataset.clip + '.mp4';
+      video.src = 'hollow-' + control.dataset.clip + '.mp4?v=13';
       video.setAttribute('aria-label','地下空洞 · ' + control.querySelector('span').textContent);
       fallback.href = video.src;
       fallback.hidden = true;
