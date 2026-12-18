@@ -64,3 +64,115 @@
 @media (max-width: 700px) {
   .online-pair { grid-template-columns: 1fr; gap: 14px; }
 }
+
+@media (min-width: 1101px) {
+  .online-pair { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .online-game { grid-template-columns: clamp(80px, 8vw, 120px) minmax(0, 1fr); gap: clamp(12px, 1.3vw, 20px); }
+}
+
+/* Game library */
+.gaming-gallery .gaming-intro { margin-bottom: clamp(30px, 3.3vw, 48px); }
+.portfolio-home .focus-games {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 1.6vw, 24px);
+}
+.portfolio-home .focus-game {
+  display: grid;
+  grid-template-columns: minmax(108px, 35%) minmax(0, 1fr);
+  min-height: 0;
+  align-items: stretch;
+  border-top: 2px solid var(--signal);
+}
+.portfolio-home .focus-poster {
+  display: grid;
+  align-items: center;
+  aspect-ratio: 2 / 3;
+  min-width: 0;
+  max-height: 265px;
+  background: #101416;
+  overflow: hidden;
+}
+.portfolio-home .focus-poster img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+.portfolio-home .focus-info {
+  padding: clamp(14px, 2vw, 26px);
+  justify-content: center;
+}
+.portfolio-home .focus-info h4 {
+  font-size: clamp(1.12rem, 1.65vw, 1.65rem);
+  line-height: 1.4;
+  margin: 3px 0 4px;
+}
+.portfolio-home .focus-subtitle {
+  margin-bottom: 8px;
+  color: var(--copy);
+}
+.portfolio-home .focus-record {
+  margin-top: auto;
+  padding-top: clamp(12px, 2vw, 23px);
+}
+.portfolio-home .focus-record strong {
+  font-size: clamp(26px, 2.6vw, 39px);
+  white-space: nowrap;
+}
+.portfolio-home .focus-tags {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-color: var(--line);
+}
+.portfolio-home .history-library {
+  gap: 14px 20px;
+}
+.portfolio-home .history-library .shelf-game {
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  transition: border-color .22s, background .22s;
+}
+.portfolio-home .history-library .shelf-info {
+  padding-top: 12px;
+}
+.portfolio-home .history-library .shelf-info h4 {
+  font-weight: 550;
+  margin: 5px 0 10px;
+}
+.portfolio-home .history-library .shelf-hours {
+  padding-top: 9px;
+}
+.portfolio-home .history-library .shelf-info > p {
+  margin-top: 7px;
+}
+.portfolio-home .online-pair { gap: 20px; }
+@media (min-width: 701px) {
+  .portfolio-home .history-library .shelf-game {
+    grid-template-columns: minmax(72px, 34%) minmax(0, 1fr);
+    gap: clamp(12px, 1.25vw, 20px);
+    align-items: center;
+  }
+  .portfolio-home .history-library .shelf-info { padding: 0; }
+  .portfolio-home .history-library .shelf-info h4 {
+    min-height: 2.8em;
+    display: grid;
+    align-content: center;
+    text-wrap: pretty;
+  }
+}
+@media (max-width: 700px) {
+  .portfolio-home .focus-games { grid-template-columns: 1fr; }
+  .portfolio-home .focus-game { grid-template-columns: minmax(90px, 36%) minmax(0, 1fr); }
+  .portfolio-home .focus-poster { max-height: none; }
+  .portfolio-home .focus-info { padding: 13px 15px; }
+  .portfolio-home .history-library { gap: 12px; }
+  .portfolio-home .history-library .shelf-game { padding: 9px; }
+  .portfolio-home .history-library .shelf-info h4 { min-height: 2.9em; }
+  .portfolio-home .history-library .shelf-info > p { font-size: .78rem; min-height: 2.8em; }
+  .portfolio-home .online-pair { gap: 12px; }
+}
+@media (hover:hover) {
+  .portfolio-home .history-library .shelf-game:hover { border-color: #666f60; background: #202629; }
+}
