@@ -65,7 +65,7 @@
       video.pause();
       video.poster = control.dataset.poster || 'hollow-' + control.dataset.clip + '.webp';
       video.src = control.dataset.src || 'hollow-' + control.dataset.clip + '.mp4?v=13';
-      video.setAttribute('aria-label',(video.dataset.project || '地下空洞') + ' · ' + control.querySelector('span').textContent);
+      video.setAttribute('aria-label',(video.dataset.project || '沉光谷地') + ' · ' + control.querySelector('span').textContent);
       fallback.href = video.src;
       fallback.hidden = true;
       start.hidden = false;
