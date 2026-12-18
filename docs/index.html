@@ -3,21 +3,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#101312">
-<meta name="description" content="雷洋 Rex 的关卡设计作品集。独立游戏、UE5 关卡白盒、地图拆解与 MMORPG 系统策划经历。">
+<meta name="description" content="雷洋 Rex 的关卡设计作品集。《地下空洞》UE5 关卡白盒、独立游戏、地图拆解与 MMORPG 系统策划经历。">
 <title>游戏与关卡设计作品集 | 雷洋 REX</title>
 <link rel="preload" href="assets/fonts/chakra-petch-latin-semibold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css?v=11">
-<link rel="stylesheet" href="games.css?v=7.1"></head>
+<link rel="stylesheet" href="games.css?v=7.1">
+<link rel="stylesheet" href="hollow.css?v=12">
+</head>
 <body id="top" class="portfolio-home"><a class="skip" href="#main">跳转至内容</a>
 <header class="nav">
-  <a class="brand" href="index.html" aria-label="雷洋 Rex 首页">
+  <div class="identity"><a class="brand" href="index.html" aria-label="雷洋 Rex 首页">
     <svg aria-hidden="true" viewBox="0 0 46 36" width="46" height="36" fill="currentColor">
       <path d="M6 1h26l8 8v9l-7 7H23l13 10H24L11 24l1-6h17l3-3v-4l-3-3H5z"/>
       <path d="M4 12h8L8 35H0zM41 28h5l-1.2 7h-5z" fill="var(--signal)"/>
     </svg>
     <span>雷洋 <b>REX</b></span>
-  </a>
+  </a><span class="discipline">游戏关卡策划</span></div>
   <nav aria-label="主导航">
     <a href="#work">作品</a>
     <a href="#about">关于我</a>
@@ -25,38 +27,40 @@
     <a href="#games">游戏经历</a>
     <a href="#contact">联系</a>
   </nav>
+  <a class="cv" href="assets/rex-resume.pdf" download="雷洋-游戏关卡策划-个人简历.pdf"><svg width="17" height="19" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 1h9l5 5v13H2zM11 1v5h5M5.5 10h7M5.5 14h5"/></svg>下载简历</a>
 </header>
 <main id="main">
 
-<section class="showcase" aria-labelledby="portfolio-name">
-  <div class="exhibits" aria-hidden="true">
-    <img class="selected" src="assets/overthrow-cover.webp" width="1900" height="1069" alt="" fetchpriority="high">
-    <img src="assets/storm-citadel.webp" alt="" fetchpriority="low">
-    <img src="assets/blackglow-night-cover.png" alt="" fetchpriority="low">
+<section class="front-stage" aria-label="重点作品 地下空洞">
+  <div class="stills" aria-hidden="true">
+    <img src="hollow-vista.webp" alt="" fetchpriority="high" width="1424" height="878" class="on">
+    <img src="hollow-bridgepath.webp" alt="" fetchpriority="low">
+    <img src="hollow-hall.webp" alt="" fetchpriority="low">
   </div>
-  <div class="signature">
-    <p class="occupation" lang="en">LEVEL DESIGNER</p>
-    <h1 id="portfolio-name"><span>雷洋</span> <b lang="en">REX</b></h1>
-    <p class="title-cn">游戏关卡策划</p>
-    <p class="profile-line">有两年多 MMORPG 系统策划经验。<br>个人作品以动作冒险关卡和白盒原型为主。</p>
-    <div class="showcase-actions">
-      <a href="#work">浏览作品</a>
-      <a href="assets/rex-resume.pdf" download="雷洋-游戏关卡策划-个人简历.pdf">下载简历 <span>PDF</span></a>
-    </div>
+  <div class="front-copy">
+    <p class="h-sign" lang="en">UNDERGROUND HOLLOW</p><h1>地下空洞</h1>
+    <p class="front-type">UE5 关卡白盒<span></span>第三人称动作解谜<span></span>20–30 分钟</p>
+    <p class="front-line">走出水洞，抬头就能看见高塔。<br>要打开塔下的城门，得先找齐三把钥匙。</p>
+    <div class="h-actions"><a class="solid-link" href="hollow.html">查看关卡设计</a><a class="trial" href="https://github.com/Hushnnn/Underground-Hollow/releases/tag/v1.1" target="_blank" rel="noopener"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M2 4.6l8-1.1v7.6H2zm9.5-1.4L22 1.7v9.4H11.5zM2 12.6h8v7.8l-8-1.1zm9.5 0H22v9.7l-10.5-1.6z"/></svg>下载试玩版<span>v1.1</span></a></div>
   </div>
-  <div class="scene-choice">
-    <a class="scene-link" href="overthrow.html" aria-live="polite" aria-atomic="true"><strong>OVERTHROW</strong><span>废城街区 · 实机画面</span></a>
-    <div class="switcher" hidden role="group" aria-label="切换作品画面">
-      <button type="button" data-work="overthrow" data-caption="废城街区 · 实机画面" aria-pressed="true" aria-label="OVERTHROW"><img src="assets/overthrow-cover.webp" alt=""></button>
-      <button type="button" data-work="stormveil" data-caption="史东薇尔城 · 白盒全景" aria-pressed="false" aria-label="STORMVEIL"><img src="assets/storm-citadel.webp" alt=""></button>
-      <button type="button" data-work="blackglow" data-caption="夜间走廊 · 实机画面" aria-pressed="false" aria-label="BLACK GLOW"><img src="assets/blackglow-night-cover.png" alt=""></button>
-    </div>
+  <div class="scene-strip" role="group" aria-label="切换地下空洞场景" hidden>
+    <span aria-live="polite">绿宝石广场</span>
+    <div><button type="button" aria-label="绿宝石广场" aria-pressed="true"><img src="hollow-vista.webp" alt=""></button><button type="button" aria-label="右岸栈桥" aria-pressed="false"><img src="hollow-bridgepath.webp" alt=""></button><button type="button" aria-label="高塔圆厅" aria-pressed="false"><img src="hollow-hall.webp" alt=""></button></div>
   </div>
 </section>
 
 <section id="work" class="works portfolio-works" aria-labelledby="work-title">
   <div class="section-heading"><h2 id="work-title">作品选集</h2><span lang="en">SELECTED WORKS</span></div>
   <div class="work-grid">
+    <a class="work-card" href="hollow.html#play">
+      <div class="work-image"><img src="hollow-titan.webp" alt="顶光下的圆厅泰坦" loading="lazy"><span class="card-play"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M10 7.8v8.4l6-4.2z" fill="currentColor" stroke="none"/></svg>观看实机片段</span></div>
+      <div class="work-details">
+        <div class="work-meta"><span class="project-kind">关卡白盒 Demo</span><span>Unreal Engine 5</span></div>
+        <h3>地下空洞 <small lang="en">UNDERGROUND HOLLOW</small></h3>
+        <p>在岔路篝火旁，往左过桥下井，往右迎战守钥骑士。我把两条路接到了同一座升降梯上，玩家可以自己决定先走哪一边。</p>
+        <span class="feature-notes">6 段实机演示<span>路线图与设计手记</span></span>
+      </div>
+    </a>
     <a class="work-card" href="overthrow.html">
       <div class="work-image"><img src="assets/overthrow-frame-2.webp" alt="穿行在废城中的主角" loading="lazy"></div>
       <div class="work-details">
@@ -108,7 +112,7 @@
 <section id="about" class="about" aria-labelledby="about-title">
   <div class="about-heading">
     <h2 id="about-title">关于我</h2>
-    <p>我是雷洋，现任乐享元游《青云诀之伏魔》系统策划。工作中，我负责角色系统、战斗玩法和活动设计。工作之余，我喜欢把玩过的关卡搭成白盒，看看自己当时为什么会选那条路。</p>
+    <p>我是雷洋，现任乐享元游《青云诀之伏魔》系统策划。工作中，我负责角色系统、战斗玩法和活动设计。工作之余，我用 UE5 做动作冒险关卡。《地下空洞》是我最近完成的一段可试玩的白盒。</p>
     <p>拆解史东薇尔城时，我在俯视图上看到了两条紧挨着的路。换到角色视角，一堵墙就把另一条路完全挡住了。现在搭白盒，我会在岔路口停下来，检查玩家能看到什么，走错了又能从哪里绕回来。</p>
     <dl class="practice-list">
       <div><dt>关卡设计</dt><dd>用 Blender 和 Unreal Engine 5 搭建白盒，结合路径图检查视线引导、垂直动线与捷径回环。</dd></div>
@@ -261,4 +265,5 @@
 <footer><span>© 2026 雷洋 / REX</span><a href="#top">返回顶部</a></footer>
 <dialog id="lightbox" aria-label="图片放大查看"><div class="lightbox-bar"><span id="imageCaption"></span><a id="originalImage" target="_blank" rel="noopener">打开原图</a><button id="closeImage" aria-label="关闭图片">关闭 ×</button></div><div class="lightbox-scroll"><img id="largeImage" alt=""></div></dialog><div class="toast" role="status" aria-live="polite" id="toast"></div>
 <script src="app.js?v=11"></script>
+<script src="hollow.js?v=12"></script>
 </body></html>

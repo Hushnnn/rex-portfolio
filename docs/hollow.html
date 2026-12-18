@@ -1,0 +1,170 @@
+<!doctype html><html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101312">
+<meta name="description" content="雷洋 Rex 的 UE5 动作冒险关卡白盒《地下空洞》。六段实机演示、七区路线图、解谜与战斗设计和 Windows 试玩版。">
+<title>地下空洞 · Underground Hollow | 雷洋 REX</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="hollow.css?v=12">
+</head>
+<body id="top" class="hollow"><a class="skip" href="#main">跳转至内容</a>
+<header class="nav">
+  <div class="identity"><a class="brand" href="index.html" aria-label="雷洋 Rex 首页">
+    <svg aria-hidden="true" viewBox="0 0 46 36" width="46" height="36" fill="currentColor">
+      <path d="M6 1h26l8 8v9l-7 7H23l13 10H24L11 24l1-6h17l3-3v-4l-3-3H5z"/>
+      <path d="M4 12h8L8 35H0zM41 28h5l-1.2 7h-5z" fill="var(--signal)"/>
+    </svg>
+    <span>雷洋 <b>REX</b></span>
+  </a><span class="discipline">游戏关卡策划</span></div>
+  <nav aria-label="主导航">
+    <a href="index.html#work">作品</a>
+    <a href="index.html#about">关于我</a>
+    <a href="index.html#experience">履历</a>
+    <a href="index.html#games">游戏经历</a>
+    <a href="index.html#contact">联系</a>
+  </nav>
+  <a class="cv" href="assets/rex-resume.pdf" download="雷洋-游戏关卡策划-个人简历.pdf"><svg width="17" height="19" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 1h9l5 5v13H2zM11 1v5h5M5.5 10h7M5.5 14h5"/></svg>下载简历</a>
+</header>
+<main id="main">
+<section class="projection" id="play" aria-labelledby="title">
+    <div class="film-heading">
+      <div><p class="h-sign" lang="en">UNDERGROUND HOLLOW</p><h1 id="title">地下空洞</h1>
+        <p>UE5 白盒 · 第三人称动作解谜 · 20–30 分钟</p>
+      </div>
+      <div class="h-actions"><a class="trial" href="https://github.com/Hushnnn/Underground-Hollow/releases/tag/v1.1" target="_blank" rel="noopener"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M2 4.6l8-1.1v7.6H2zm9.5-1.4L22 1.7v9.4H11.5zM2 12.6h8v7.8l-8-1.1zm9.5 0H22v9.7l-10.5-1.6z"/></svg>下载试玩版<span>v1.1</span></a><span class="b-slot" data-bili aria-disabled="true">B 站完整视频 · 待上线</span></div>
+    </div>
+    <div class="cinema">
+      <div class="screen">
+        <video id="reel" src="hollow-intro.mp4" aria-label="地下空洞 · 洞窟教学" controls playsinline preload="none" poster="hollow-intro.webp"><a href="hollow-intro.mp4">查看第一段实机演示</a></video>
+        <button class="start-film" type="button" aria-label="播放实机片段" hidden><svg width="30" height="30" viewBox="0 0 30 30" fill="currentColor" aria-hidden="true"><path d="M8 4v22l18-11z"/></svg></button>
+        <a class="fallback" target="_blank" rel="noopener" href="hollow-intro.mp4" hidden>在新窗口打开视频</a>
+      </div>
+      <div class="film-notes"><div class="film-kind"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M10 7.8v8.4l6-4.2z" fill="currentColor" stroke="none"/></svg><h2>实机讲解</h2><span>01 / 06</span></div>
+        <div aria-live="polite"><div class="chapter-note" data-note="intro">
+              <h3>从攀爬到第一次通电</h3><p>草绿色竖面告诉玩家哪里能抓住。进洞后，我把蓝门放在低处，让玩家绕上岩壁，按下开关后，镜头再带玩家看一眼刚打开的门。</p>
+              <div class="moments" aria-label="跳转至片段中的设计细节"><button type="button" data-at="0"><time>00:00</time>翻上台沿，蹲过低梁</button><button type="button" data-at="9.2"><time>00:09</time>按下开关，镜头切回蓝门</button><button type="button" data-at="14.75"><time>00:14</time>射中导电盘，黄台升起</button><button type="button" data-at="19.4"><time>00:19</time>进入圆场，避开地刺</button></div>
+            </div>
+            <div class="chapter-note" data-note="opening" hidden>
+              <h3>先认出高塔，再找下坡路</h3><p>洞口正对塔门，玩家一眼就知道要去哪。真正能走的路在右手边，途中还会经过一扇暂时打不开的黄门。</p>
+              <div class="moments" aria-label="跳转至片段中的设计细节"><button type="button" data-at="0"><time>00:00</time>洞口望塔，确认方向</button><button type="button" data-at="4.9"><time>00:04</time>记住只能从内侧开的黄门</button><button type="button" data-at="9"><time>00:09</time>炸开红岩，露出坡道</button><button type="button" data-at="13.5"><time>00:13</time>水晶旁遇见旅人</button></div>
+            </div>
+            <div class="chapter-note" data-note="forkplay" hidden>
+              <h3>同一个路口，两种挑战</h3><p>左边先绕到骑士一侧升起栈桥，去井口放下滚石。右边是下坡路，红钥匙就在骑士身后的高台上。</p>
+              <div class="moments" aria-label="跳转至片段中的设计细节"><button type="button" data-at="0"><time>00:00</time>以篝火为起点，看清两路</button><button type="button" data-at="4"><time>00:04</time>拉杆升桥，接通两岸</button><button type="button" data-at="10.4"><time>00:10</time>放下滚石，砸开井口</button><button type="button" data-at="15.9"><time>00:15</time>另一条路上的守钥骑士</button></div>
+            </div>
+            <div class="chapter-note" data-note="gates" hidden>
+              <h3>一支箭，两道闸</h3><p>木箱还在移动，箭只能给一块盘供电。留意箱子何时越过前闸，再看导电箭换盘后，后闸和断梯的位置关系。</p>
+              <div class="moments" aria-label="跳转至片段中的设计细节"><button type="button" data-at="0"><time>00:00</time>看木箱穿过前闸</button><button type="button" data-at="4.4"><time>00:04</time>切换导电盘，落闸截箱</button><button type="button" data-at="10.7"><time>00:10</time>踩上木箱，够到断梯</button></div>
+            </div>
+            <div class="chapter-note" data-note="return" hidden>
+              <h3>从门的另一面回来</h3><p>从柱廊落到检修室，沿石阶拿到蓝钥匙后，沿金色线路找到导电盘。黄门一开，远处的高塔重新出现在画面里。</p>
+              <div class="moments" aria-label="跳转至片段中的设计细节"><button type="button" data-at="0"><time>00:00</time>穿过裂板区，取蓝钥匙</button><button type="button" data-at="6.2"><time>00:06</time>找到回水台的导电盘</button><button type="button" data-at="10.6"><time>00:10</time>通电，打开回程的黄门</button><button type="button" data-at="15"><time>00:15</time>再次望见高塔和水晶</button></div>
+            </div>
+            <div class="chapter-note" data-note="final" hidden>
+              <h3>出口变成了战场</h3><p>三条彩线把水晶与塔门连在一起。集齐钥匙、登上高塔后，最后一次战斗发生在看似已经能离开的地方。</p>
+              <div class="moments" aria-label="跳转至片段中的设计细节"><button type="button" data-at="0"><time>00:00</time>沿三色线路回到大门</button><button type="button" data-at="6.8"><time>00:06</time>泰坦降临，挡住出口</button><button type="button" data-at="10.3"><time>00:10</time>沿圆厅外圈闪避</button></div>
+            </div></div>
+      </div>
+      <div class="reel-picker" role="group" aria-label="选择实机片段" hidden><button type="button" aria-pressed="true" data-clip="intro" aria-controls="reel"><span>洞窟教学</span><small>00:24</small></button>
+          <button type="button" aria-pressed="false" data-clip="opening" aria-controls="reel"><span>初见高塔</span><small>00:20</small></button>
+          <button type="button" aria-pressed="false" data-clip="forkplay" aria-controls="reel"><span>篝火分路</span><small>00:23</small></button>
+          <button type="button" aria-pressed="false" data-clip="gates" aria-controls="reel"><span>双闸截箱</span><small>00:19</small></button>
+          <button type="button" aria-pressed="false" data-clip="return" aria-controls="reel"><span>回到广场</span><small>00:19</small></button>
+          <button type="button" aria-pressed="false" data-clip="final" aria-controls="reel"><span>圆厅决战</span><small>00:15</small></button></div>
+    </div>
+    <p class="film-credit">精剪片段配乐　A Moment’s Peace / 桜庭統</p>
+    <noscript>其他实机片段　<a href="hollow-opening.mp4">初见高塔</a>　<a href="hollow-forkplay.mp4">篝火分路</a>　<a href="hollow-gates.mp4">双闸截箱</a>　<a href="hollow-return.mp4">回到广场</a>　<a href="hollow-final.mp4">圆厅决战</a></noscript>
+  </section>
+<div class="atlas">
+  <aside aria-label="关卡设计目录">
+    <a href="#play">实机讲解</a><a href="#overview">关卡布局</a><a href="#learn">洞窟教学</a><a href="#plaza">广场与分路</a><a href="#river">井底地下河</a><a href="#loop">回程与捷径</a><a href="#spire">高塔决战</a><a href="#install">下载试玩</a>
+  </aside>
+  <article class="journal">
+    <section id="overview">
+      <p class="h-sign" lang="en">LEVEL LAYOUT</p>
+      <h2>高塔一直在眼前，路却要往地下走</h2>
+      <p>小光在一条泛着红光的通道里叫醒主角。两人想回到地面，唯一的出口在高塔上。走出水洞时，塔门就在对面。下到广场，玩家才看清横在面前的城墙和三道不同颜色的锁。</p>
+      <p>做这段白盒时，我先定了两处地标。高塔告诉玩家最终要去哪，绿水晶标出每次探索后要回来的地方。两把钥匙可以按不同顺序拿，所以无论从哪个出口回来，都得让玩家尽快认出自己在哪。</p>
+      <div class="maps">
+        <div class="map-picker" role="group" aria-label="切换地图视图" hidden><button type="button" aria-pressed="true">实景路线</button><button type="button" aria-pressed="false">七区平面图</button><button type="button" aria-pressed="false">白盒原景</button></div>
+        <figure><button class="zoom" type="button" data-image="hollow-routes.webp" data-caption="白线从洞口到广场，橙线沿左坡上行。到篝火再选红、蓝两路。" aria-label="放大查看白线从洞口到广场，橙线沿左坡上行。到篝火再选红、蓝两路。"><img src="hollow-routes.webp" alt="绿宝石广场、岔路篝火、井口与高塔的实景动线" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>白线从洞口到广场，橙线沿左坡上行。到篝火再选红、蓝两路。</figcaption></figure>
+        <figure><button class="zoom" type="button" data-image="hollow-plan.webp" data-caption="左图为教学通道、废弃洞窟和首领圆场。右图从广场展开，F 标在井口处。" aria-label="放大查看左图为教学通道、废弃洞窟和首领圆场。右图从广场展开，F 标在井口处。"><img src="hollow-plan.webp" alt="七个区域的顶视图，含两幅 20 米比例尺" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>左图为教学通道、废弃洞窟和首领圆场。右图从广场展开，F 标在井口处。</figcaption></figure>
+        <figure><button class="zoom" type="button" data-image="hollow-look1.webp" data-caption="洞口视角。高塔露在城墙上方，近处的绿水晶和火光落在广场中央。" aria-label="放大查看洞口视角。高塔露在城墙上方，近处的绿水晶和火光落在广场中央。"><img src="hollow-look1.webp" alt="洞口视角。高塔露在城墙上方，近处的绿水晶和火光落在广场中央。" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>洞口视角。高塔露在城墙上方，近处的绿水晶和火光落在广场中央。</figcaption></figure>
+      </div>
+      <dl class="regions"><div><dt>A – C</dt><dd><b>教学通道、废弃洞窟、首领圆场</b>沿单一路线学会移动和导电，打过哥布林首领，穿过水洞。</dd></div>
+      <div><dt>D – F</dt><dd><b>绿宝石广场、岩壁高台、井底地下河</b>旅人留下黄钥匙。红、蓝钥匙由玩家自选先后，路线在井前相接。</dd></div>
+      <div><dt>G</dt><dd><b>高塔圆厅</b>把钥匙嵌进三色门，沿礼阶登塔，在圆厅迎战泰坦。</dd></div></dl>
+    </section>
+    <section id="learn">
+      <p class="h-sign" lang="en">TRAVERSAL &amp; TEACHING</p>
+      <h2>先让玩家记住一扇门</h2>
+      <p>开场两座圆台相隔 4.33 米，需要助跑起跳。翻过约 2 米高的草绿色台沿，下一道青绿色横梁只留了 1.3 米的净高。玩家得收住脚，蹲下来走过去。这样，颜色、形状和动作在第一段通道里就能对上。</p>
+      <p>进废弃洞窟，先撞见一扇打不开的蓝门。我把开关放在高处，玩家得沿洞壁绕上去。按下开关时，镜头切回低处，正好看见蓝门滑开。这时折返就有了明确的去处，门后的导电箭也成了这段小回环的奖励。</p>
+      <p>第一次用箭时，导电盘和黄台之间只有一条金色线路。箭射中，线路亮起，平台随之上升。到地下河，玩家还会遇见相同的装置，这次却要同时照看两道闸。</p>
+      <a href="hollow-intro.mp4" data-watch="intro" class="watch-part"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M10 7.8v8.4l6-4.2z" fill="currentColor" stroke="none"/></svg>看蓝门开启和导电台升起</a>
+    </section>
+    <section id="plaza">
+      <p class="h-sign" lang="en">SIGHTLINES &amp; ROUTES</p>
+      <h2>从广场到篝火，什么时候让玩家选路？</h2>
+      <p>打过第一位首领，我把路收进水洞，用一盏火把照亮下一块踏板。出洞时，视野才一下打开。玩家看见高塔，却没法直走，得沿右廊给爆炸箭充能，炸开红岩，才能下到水晶旁。</p>
+      <p>受伤的旅人说，红钥匙有强敌把守，另一把在地底河。他留下黄钥匙后，两条线索先共用一段上坡路。玩家避开滚石，沿崖边登高，顺着火光找到导电盘，穿过黄门才到岔路篝火。</p>
+      <figure><button class="zoom" type="button" data-image="hollow-fork.webp" data-caption="站在岔路篝火看出去，左侧栈道通往井口，右侧坡道通往红钥匙。" aria-label="放大查看站在岔路篝火看出去，左侧栈道通往井口，右侧坡道通往红钥匙。"><img src="hollow-fork.webp" alt="站在岔路篝火看出去，左侧栈道通往井口，右侧坡道通往红钥匙。" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>站在岔路篝火看出去，左侧栈道通往井口，右侧坡道通往红钥匙。</figcaption></figure>
+      <div class="two-ways">
+        <div><h3>向左，过桥下井</h3><p>桥一开始还没升起。我把拉杆放在骑士那一侧，让玩家循着木板和火把绕上平台。拉动开关，镜头转向桥头。约 2.6 秒后两岸连通，柱顶多了一条直路，桥下原来的路仍然能走。</p></div>
+        <div><h3>向右，迎战守钥骑士</h3><p>沿下坡接近红钥匙，先看清骑士和退路。拿到钥匙后，向上爬竖梯可以接到井前，从内侧打开蓝门则能回到广场。</p></div>
+      </div>
+      <a href="hollow-opening.mp4" data-watch="opening" class="watch-part"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M10 7.8v8.4l6-4.2z" fill="currentColor" stroke="none"/></svg>看出洞与破岩</a><a href="hollow-forkplay.mp4" data-watch="forkplay" class="watch-part"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M10 7.8v8.4l6-4.2z" fill="currentColor" stroke="none"/></svg>看升桥、破井与守钥骑士</a>
+    </section>
+    <section id="river">
+      <p class="h-sign" lang="en">PUZZLE DESIGN</p>
+      <h2>井底地下河，怎样让木箱停在断梯下？</h2>
+      <p>放下滚石砸开井口，跳进水里，游到浅滩上岸。下层水道的尽头有一截悬空的梯子，脚下的木箱够高，却会随水漂走。玩家站在岸边就能看见两块导电盘和它们各自连着的闸门。</p>
+      <figure><button class="zoom" type="button" data-image="hollow-river.webp" data-caption="下层水道。井底上岸后经过蓝开关和渡口，借木箱接上断梯，再到笼梯。" aria-label="放大查看下层水道。井底上岸后经过蓝开关和渡口，借木箱接上断梯，再到笼梯。"><img src="hollow-river.webp" alt="下层水道。井底上岸后经过蓝开关和渡口，借木箱接上断梯，再到笼梯。" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>下层水道。井底上岸后经过蓝开关和渡口，借木箱接上断梯，再到笼梯。</figcaption></figure>
+      <h3>把瞄准的难点换成对时机的判断</h3>
+      <p>先射 A 盘抬起前闸，让木箱漂过去。等箱子越过闸线，改射 B 盘，后闸落下，正好把箱子拦在断梯下。玩家跳上箱子，按 E 接梯。导电箭一旦换盘，原来的闸就会复位。</p>
+      <p>换得太晚，木箱会漂走。我让上游自动补一个新箱子。玩家留在原地就能再试，也能多看一遍木箱经过两道闸所需的时间。</p>
+      <a href="hollow-gates.mp4" data-watch="gates" class="watch-part"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M10 7.8v8.4l6-4.2z" fill="currentColor" stroke="none"/></svg>看完整的换盘截箱过程</a>
+      <div class="plate">
+        <figure><button class="zoom" type="button" data-image="hollow-pillars.webp" data-caption="上层柱廊。笼梯接到柱外侧，裂板下方是检修室。" aria-label="放大查看上层柱廊。笼梯接到柱外侧，裂板下方是检修室。"><img src="hollow-pillars.webp" alt="上层柱廊。笼梯接到柱外侧，裂板下方是检修室。" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>上层柱廊。笼梯接到柱外侧，裂板下方是检修室。</figcaption></figure>
+        <div><h3>上层的裂板，要故意踩穿</h3>
+        <p>踩下压板，笼梯升高约 23.6 米。绕着圆柱往上走，连续跑过三块裂板，板面来不及塌。到走廊尽头，从侧窗往下看，一束暖光正照着检修室的旧石阶。</p>
+        <p>这时再走回去，停在中间那块板上，才能落到通往蓝钥匙的房间。两侧落点留了补给和短梯，落错了也能回到窗边重新判断。</p></div>
+      </div>
+    </section>
+    <section id="loop">
+      <p class="h-sign" lang="en">LOOPS &amp; SHORTCUTS</p>
+      <h2>哪一段路值得再走一次？</h2>
+      <p>第一次经过水洞，抬头能看见一份绷带，却够不到。从地下河上层柱廊绕进暗道，出口正好落在当初看见的高台上。那份绷带留给还记得它的人。急着开城门，也可以带上蓝钥匙，从回水台直接回广场。</p>
+      <p>滚石坡的处理恰好相反。第一次躲滚石、找攀爬点有挑战，原路折返却只会拖慢节奏。所以我把升桥和竖梯接到井前，留了一部通往中央篝火的电梯。</p>
+      <div class="pair"><figure><button class="zoom" type="button" data-image="hollow-cliff.webp" data-caption="升桥和竖梯通往同一个井前路口。" aria-label="放大查看升桥和竖梯通往同一个井前路口。"><img src="hollow-cliff.webp" alt="升桥和竖梯通往同一个井前路口。" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>升桥和竖梯通往同一个井前路口。</figcaption></figure><figure><button class="zoom" type="button" data-image="hollow-loops.webp" data-caption="从蓝门小回环到跨区捷径，再到回水洞的可选暗道。" aria-label="放大查看从蓝门小回环到跨区捷径，再到回水洞的可选暗道。"><img src="hollow-loops.webp" alt="从蓝门小回环到跨区捷径，再到回水洞的可选暗道。" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>从蓝门小回环到跨区捷径，再到回水洞的可选暗道。</figcaption></figure></div>
+      <a href="hollow-return.mp4" data-watch="return" class="watch-part"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M10 7.8v8.4l6-4.2z" fill="currentColor" stroke="none"/></svg>看黄门打开后如何重回广场</a>
+    </section>
+    <section id="spire">
+      <p class="h-sign" lang="en">ENCOUNTER &amp; PACING</p>
+      <h2>同样开阔的空间，圆厅里没有退路</h2>
+      <p>三把钥匙依次嵌进门上的插槽。走上弧形礼阶，灯随脚步逐盏点亮。最后一份绷带留在入口外，厅里只剩顶光下的升降台。</p>
+      <figure><button class="zoom" type="button" data-image="hollow-hall.webp" data-caption="光落在厅心的升降台上，四周留出一圈连续的闪避空间。" aria-label="放大查看光落在厅心的升降台上，四周留出一圈连续的闪避空间。"><img src="hollow-hall.webp" alt="光落在厅心的升降台上，四周留出一圈连续的闪避空间。" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>光落在厅心的升降台上，四周留出一圈连续的闪避空间。</figcaption></figure>
+      <p>第一次按 E，入口被锁链封住，脚下的升降台收回地下。小光从身后提醒主角，泰坦随即落地。广场上，玩家有时间停下来辨认方向。在圆厅里，同样的空地要用来拉开距离、绕到侧面找反击的机会。击败泰坦，再按一次 E，两人才能离开地下。</p>
+      <a href="hollow-final.mp4" data-watch="final" class="watch-part"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M10 7.8v8.4l6-4.2z" fill="currentColor" stroke="none"/></svg>看三色门与泰坦登场</a>
+      <div class="plate tempo">
+        <figure><button class="zoom" type="button" data-image="hollow-pace.webp" data-caption="以先取红钥匙的 25 分钟路线为例。纵轴为预期紧张度，从 1 到 5。" aria-label="放大查看以先取红钥匙的 25 分钟路线为例。纵轴为预期紧张度，从 1 到 5。"><img src="hollow-pace.webp" alt="以先取红钥匙的 25 分钟路线为例。纵轴为预期紧张度，从 1 到 5。" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>以先取红钥匙的 25 分钟路线为例。纵轴为预期紧张度，从 1 到 5。</figcaption></figure>
+        <div><h3>两场首领战之间</h3><p>第一处高峰在哥布林首领战。随后让玩家在广场停下来听旅人说话，再把压力交给守钥骑士、双闸和裂板。两把钥匙的顺序可以互换，最后一处高峰始终留给泰坦。</p></div>
+      </div>
+    </section>
+    <section id="install">
+      <p class="h-sign" lang="en">PLAY THE DEMO</p>
+      <h2>试玩《地下空洞》</h2>
+      <p>Windows 64 位，约 752 MiB。打开 GitHub 发布页，在 Assets 中选择 <code>Underground_v1.1_Win64.zip</code>。完整解压后运行 <code>地下空洞.exe</code>。</p>
+      <div class="h-actions"><a class="trial" href="https://github.com/Hushnnn/Underground-Hollow/releases/tag/v1.1" target="_blank" rel="noopener"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M2 4.6l8-1.1v7.6H2zm9.5-1.4L22 1.7v9.4H11.5zM2 12.6h8v7.8l-8-1.1zm9.5 0H22v9.7l-10.5-1.6z"/></svg>下载试玩版<span>v1.1</span></a><a class="text-link" href="#play">回看实机讲解</a></div>
+    </section>
+  </article>
+</div>
+<a class="next-project" href="overthrow.html"><span class="micro">下一件作品 · 独立 Demo</span><strong>OVERTHROW</strong></a>
+</main>
+<footer><span>© 2026 雷洋 / REX</span><a href="#top">返回顶部</a></footer>
+<dialog id="lightbox" aria-label="图片放大查看"><div class="lightbox-bar"><span id="imageCaption"></span><a id="originalImage" target="_blank" rel="noopener">打开原图</a><button id="closeImage" aria-label="关闭图片">关闭 ×</button></div><div class="lightbox-scroll"><img id="largeImage" alt=""></div></dialog><div class="toast" role="status" aria-live="polite" id="toast"></div>
+<script src="app.js?v=11"></script>
+<script src="hollow.js?v=12"></script>
+</body></html>
