@@ -3,19 +3,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#101312">
-<meta name="description" content="雷洋独立制作的 2.5D 动作冒险游戏 OVERTHROW，含实机演示、场景设计与双结局。">
-<title>OVERTHROW | 雷洋 REX</title>
+<meta name="description" content="雷洋 Rex 的独立作品 OVERTHROW。2.5D 横版动作冒险 Demo，展示抵抗军营地、森林与废墟的场景搭建、战斗原型、存档重试与双结局。">
+<title>OVERTHROW · 开发记录 | 雷洋 REX</title>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=11"></head>
-<body id="top"><a class="skip" href="#main">跳转至内容</a>
+<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="hollow.css?v=14">
+</head>
+<body id="top" class="hollow case-study overthrow"><a class="skip" href="#main">跳转至内容</a>
 <header class="nav">
-  <a class="brand" href="index.html" aria-label="雷洋 Rex 首页">
+  <div class="identity"><a class="brand" href="index.html" aria-label="雷洋 Rex 首页">
     <svg aria-hidden="true" viewBox="0 0 46 36" width="46" height="36" fill="currentColor">
       <path d="M6 1h26l8 8v9l-7 7H23l13 10H24L11 24l1-6h17l3-3v-4l-3-3H5z"/>
       <path d="M4 12h8L8 35H0zM41 28h5l-1.2 7h-5z" fill="var(--signal)"/>
     </svg>
     <span>雷洋 <b>REX</b></span>
-  </a>
+  </a><span class="discipline">游戏关卡策划</span></div>
   <nav aria-label="主导航">
     <a href="index.html#work">作品</a>
     <a href="index.html#about">关于我</a>
@@ -23,36 +25,119 @@
     <a href="index.html#games">游戏经历</a>
     <a href="index.html#contact">联系</a>
   </nav>
+  <a class="cv" href="assets/rex-resume.pdf" download="雷洋-游戏关卡策划-个人简历.pdf"><svg width="17" height="19" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 1h9l5 5v13H2zM11 1v5h5M5.5 10h7M5.5 14h5"/></svg>下载简历</a>
 </header>
 <main id="main">
-<section class="detail-hero"><img src="assets/overthrow-cover.webp" alt="OVERTHROW 项目封面" fetchpriority="high"><div class="detail-hero-shade"></div><div class="detail-title"><a class="back-link" href="index.html#work">返回作品集</a><span class="project-kind detail-kind">独立 Demo</span><h1>OVERTHROW</h1><p>独立开发的 2.5D 动作冒险游戏，采用三维场景与像素角色。</p>
-    <div class="download-row">
-      <a id="video" class="solid-link" href="https://www.bilibili.com/video/BV1Vi421Q7CY/" target="_blank" rel="noopener">在 B 站观看实机演示</a>
-    </div></div>
+<section class="projection" id="play" aria-labelledby="title">
+    <div class="film-heading"><div>
+ <p class="h-sign" lang="en">INDEPENDENT GAME</p><h1 id="title">OVERTHROW</h1><p>独立开发 · 2.5D 动作冒险 · Unity / Aseprite</p>
+ </div><div class="h-actions"><a href="https://www.bilibili.com/video/BV1Vi421Q7CY/" target="_blank" rel="noopener" class="trial">B 站完整视频 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" aria-hidden="true"><path d="M5 19 19 5 M6 5h13v13"/></svg></a><a class="b-slot" target="_blank" rel="noopener" href="https://pan.baidu.com/s/1uefYPcbbGcqw0G5BgDoRWQ?pwd=3jdu">下载 Demo · 3jdu ↗</a></div></div>
+ <div class="cinema" id="video">
+  <div class="screen">
+   <video id="reel" data-project="OVERTHROW" aria-label="OVERTHROW · 营地教学" src="ot-training.mp4" controls playsinline preload="none" poster="overthrow-bili.jpg"><a href="ot-training.mp4">查看第一段视频</a></video>
+   <button class="start-film" type="button" aria-label="播放实机演示" hidden><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M10 7.8v8.4l6-4.2z" fill="currentColor" stroke="none"/></svg><span>播放实机演示</span></button>
+   <a class="fallback" target="_blank" rel="noopener" href="ot-training.mp4" hidden>在新窗口打开视频</a>
+  </div>
+  <div class="film-notes">
+   <div class="film-kind"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M10 7.8v8.4l6-4.2z" fill="currentColor" stroke="none"/></svg><h2>实机演示</h2><span>01 / 04</span></div>
+   <div aria-live="polite"><div class="chapter-note" data-note="ot-training">
+ <h3>剑士与基础操作</h3><p>柜台前保留一块空地。结束剑士对话后，攻击和闪避的按键提示出现在角色上方，方便就地试招。</p>
+ <div class="moments" aria-label="跳转至片段中的设计细节"><button type="button" data-at="0"><time>00:00</time>剑士对话</button><button type="button" data-at="4"><time>00:04</time>攻击与闪避提示</button><button type="button" data-at="9"><time>00:09</time>挥砍与换位</button></div></div>
+<div class="chapter-note" data-note="ot-forest" hidden>
+ <h3>林间路线与警戒线</h3><p>坡面上有跳跃提示，树干上有指向塔尔塔罗斯的箭头。靠近城郊时，铁丝网和警告牌开始遮住前景。</p>
+ <div class="moments" aria-label="跳转至片段中的设计细节"><button type="button" data-at="0"><time>00:00</time>存档机与跳跃提示</button><button type="button" data-at="5"><time>00:05</time>小型机械敌人</button><button type="button" data-at="11"><time>00:11</time>树干上的路标</button><button type="button" data-at="23"><time>00:23</time>TARTARUS 警戒线</button></div></div>
+<div class="chapter-note" data-note="ot-retry" hidden>
+ <h3>废墟战斗与存档恢复</h3><p>战败画面使用了「连接中断」的设定。重新连接后，角色回到最近的存档机，生命值恢复到 100%。</p>
+ <div class="moments" aria-label="跳转至片段中的设计细节"><button type="button" data-at="0"><time>00:00</time>人形机械敌人</button><button type="button" data-at="6"><time>00:06</time>连接中断</button><button type="button" data-at="10"><time>00:10</time>存档点重生</button><button type="button" data-at="19"><time>00:19</time>再次交战</button></div></div>
+<div class="chapter-note" data-note="ot-core" hidden>
+ <h3>悬空目标与地面追击</h3><p>主脑悬在机房中央，追击者占据地面。跳斩能打到主脑，起跳前还要给落地留出位置。</p>
+ <div class="moments" aria-label="跳转至片段中的设计细节"><button type="button" data-at="0"><time>00:00</time>上下两层威胁</button><button type="button" data-at="7"><time>00:07</time>跳斩命中反馈</button><button type="button" data-at="17.8"><time>00:17</time>主脑破碎</button></div></div></div>
+  </div>
+  <div class="reel-picker" role="group" aria-label="选择视频片段" hidden><button type="button" aria-pressed="true" data-clip="ot-training" data-src="ot-training.mp4" data-poster="overthrow-bili.jpg" aria-controls="reel"><span>营地教学</span><small>00:15</small></button>
+<button type="button" aria-pressed="false" data-clip="ot-forest" data-src="ot-forest.mp4" data-poster="ot-forest.webp" aria-controls="reel"><span>森林关卡</span><small>00:25</small></button>
+<button type="button" aria-pressed="false" data-clip="ot-retry" data-src="ot-retry.mp4" data-poster="ot-retry.webp" aria-controls="reel"><span>战斗重试</span><small>00:25</small></button>
+<button type="button" aria-pressed="false" data-clip="ot-core" data-src="ot-core.mp4" data-poster="ot-core.webp" aria-controls="reel"><span>主脑战</span><small>00:24</small></button></div>
+ </div>
+ <p class="film-credit">制作时间　2024.03 — 2024.05　·　独立完成游戏设计、开发与像素角色动画</p>
+ <noscript><a href="ot-training.mp4">营地教学</a>　<a href="ot-forest.mp4">森林关卡</a>　<a href="ot-retry.mp4">战斗重试</a>　<a href="ot-core.mp4">主脑战</a></noscript>
 </section>
-<div class="project-spec"><div><span>类型</span>动作冒险</div><div><span>制作时间</span>2024.03 — 2024.05</div><div><span>分工</span>独立开发</div><div><span>工具</span>Unity / Aseprite</div></div>
-<div class="detail-layout">
-<aside aria-label="项目章节"><a href="#overview">项目概述</a><a href="https://www.bilibili.com/video/BV1Vi421Q7CY/" target="_blank" rel="noopener">B 站实机演示</a><a href="#design">场景与叙事</a><a href="#gallery">游戏画面与设定</a><a href="index.html#contact">联系我</a></aside><div class="detail-body">
-<section id="overview"><h2>项目概述</h2><p class="lead">故事以人工智能失控后的废墟城市为背景，主要场景包括抵抗军营地、森林、城市街区和主脑机房。我独立完成游戏设计和开发，用 Unity 制作场景与玩法逻辑，在 Aseprite 中绘制角色和逐帧动画。</p><div class="download-row"><a class="solid-link" href="https://pan.baidu.com/s/1uefYPcbbGcqw0G5BgDoRWQ?pwd=3jdu" target="_blank" rel="noopener">获取游戏 Demo</a><span>百度网盘 · 提取码 3jdu</span></div>
-</section>
-<section id="design"><h2>场景与叙事</h2>
-<article class="design-section"><h3>抵抗军营地与环境叙事</h3><p>营地是开场对话的主要场景。临时隔间内密集的病床和医疗设备交代了抵抗军的生存状况，窗外的残破楼体补充了城市背景。</p>
-<figure class=""><button class="zoom" data-image="assets/overthrow-base.webp" data-caption="抵抗军营地 · 引擎内场景" aria-label="放大查看：抵抗军营地 · 引擎内场景"><img src="assets/overthrow-base.webp" alt="抵抗军营地 · 引擎内场景" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>抵抗军营地 · 引擎内场景</figcaption></figure>
-</article>
-<article class="design-section"><h3>森林地形与角色辨识度</h3><p>森林采用三维地形，山体和树木构成前后景。二维角色保留清晰的黑色轮廓，便于在复杂背景中辨认动作。</p>
-<figure class=""><button class="zoom" data-image="assets/overthrow-forest.webp" data-caption="森林区域 · 引擎内场景" aria-label="放大查看：森林区域 · 引擎内场景"><img src="assets/overthrow-forest.webp" alt="森林区域 · 引擎内场景" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>森林区域 · 引擎内场景</figcaption></figure>
-</article>
-<article class="design-section"><h3>主脑机房与双结局</h3><p>主脑悬在机房中央，是终局场景的视觉中心。两条结局共用此前的关卡流程，最终分支取决于玩家选择继续反抗还是加入主脑。</p>
-<figure class=""><button class="zoom" data-image="assets/overthrow-game-boss.webp" data-caption="AI 主脑 · 实机画面" aria-label="放大查看：AI 主脑 · 实机画面"><img src="assets/overthrow-game-boss.webp" alt="AI 主脑 · 实机画面" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>AI 主脑 · 实机画面</figcaption></figure>
-</article>
-</section>
-<section id="gallery"><h2>游戏画面与设定</h2><div class="gallery">
-<figure class=""><button class="zoom" data-image="assets/overthrow-city.webp" data-caption="废墟城市 · 实机画面" aria-label="放大查看：废墟城市 · 实机画面"><img src="assets/overthrow-city.webp" alt="废墟城市 · 实机画面" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>废墟城市 · 实机画面</figcaption></figure>
-<figure class=""><button class="zoom" data-image="assets/overthrow-boss.webp" data-caption="终局空间 · 引擎内场景" aria-label="放大查看：终局空间 · 引擎内场景"><img src="assets/overthrow-boss.webp" alt="终局空间 · 引擎内场景" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>终局空间 · 引擎内场景</figcaption></figure>
-<figure class="tall-image"><button class="zoom" data-image="assets/overthrow-poster.webp" data-caption="项目展板 · 世界观、流程、角色与场景" aria-label="放大查看：项目展板 · 世界观、流程、角色与场景"><img src="assets/overthrow-poster.webp" alt="项目展板 · 世界观、流程、角色与场景" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>项目展板 · 世界观、流程、角色与场景</figcaption></figure></div>
-</section></div></div><a class="next-project" href="forest.html"><span class="micro">下一件作品 · 实验 Demo</span><strong>FOREST/PATHS</strong></a>
+<div class="atlas">
+ <aside aria-label="开发记录目录">
+  <strong class="doc-head">开发记录</strong>
+  <a href="#play">实机演示</a><a href="#overview">项目概述</a><a href="#training">营地教学</a><a href="#design">场景设计</a><a href="#gallery">角色与敌人</a><a href="#retry">存档重试</a><a href="#finale">主脑与结局</a><a href="#download">下载试玩</a>
+ </aside>
+ <article class="journal">
+  <section id="overview">
+    <p class="h-sign" lang="en">GAME OVERVIEW</p>
+    <h2>仿生人与旧日城</h2>
+    <p>OVERTHROW 是我在 2024 年 3 月到 5 月独立完成的横版动作冒险 Demo。场景和玩法逻辑用 Unity 制作，角色和逐帧动画在 Aseprite 里绘制。</p>
+    <p>主角是一名被抵抗军救回的仿生人。抵抗军希望借他的力量摧毁 AI 主脑。主脑却把自己描述为人类的拯救者，并邀请仿生人加入。两条结局共用营地、森林和旧日城废墟，分歧留在机房里。</p>
+    <div class="maps"><div class="map-picker" role="group" hidden aria-label="切换图示"><button type="button" aria-pressed="true">营地</button><button type="button" aria-pressed="false">森林</button><button type="button" aria-pressed="false">旧日城</button><button type="button" aria-pressed="false">机房</button></div>
+<figure><button type="button" class="zoom" data-image="assets/overthrow-base.webp" data-caption="抵抗军营地。病房和训练区共用一处临时据点。" aria-label="放大查看抵抗军营地。病房和训练区共用一处临时据点。"><img width="1564" height="897" loading="lazy" decoding="async" src="assets/overthrow-base.webp" alt="抵抗军营地。病房和训练区共用一处临时据点。"><span class="zoom-hint">查看大图</span></button><figcaption>抵抗军营地。病房和训练区共用一处临时据点。</figcaption></figure>
+<figure><button type="button" class="zoom" data-image="assets/overthrow-forest.webp" data-caption="森林场景。树木和倾斜楼体在横向道路两侧延伸。" aria-label="放大查看森林场景。树木和倾斜楼体在横向道路两侧延伸。"><img width="1620" height="897" loading="lazy" decoding="async" src="assets/overthrow-forest.webp" alt="森林场景。树木和倾斜楼体在横向道路两侧延伸。"><span class="zoom-hint">查看大图</span></button><figcaption>森林场景。树木和倾斜楼体在横向道路两侧延伸。</figcaption></figure>
+<figure><button type="button" class="zoom" data-image="ot-ruins.webp" data-caption="旧日城废墟的轴测视图。高架、楼群与前方的横向通路。" aria-label="放大查看旧日城废墟的轴测视图。高架、楼群与前方的横向通路。"><img width="1586" height="896" loading="lazy" decoding="async" src="ot-ruins.webp" alt="旧日城废墟的轴测视图。高架、楼群与前方的横向通路。"><span class="zoom-hint">查看大图</span></button><figcaption>旧日城废墟的轴测视图。高架、楼群与前方的横向通路。</figcaption></figure>
+<figure><button type="button" class="zoom" data-image="assets/overthrow-boss.webp" data-caption="机房剖面。主脑位于房间中轴，中央台座两侧留有移动空间。" aria-label="放大查看机房剖面。主脑位于房间中轴，中央台座两侧留有移动空间。"><img width="1720" height="816" loading="lazy" decoding="async" src="assets/overthrow-boss.webp" alt="机房剖面。主脑位于房间中轴，中央台座两侧留有移动空间。"><span class="zoom-hint">查看大图</span></button><figcaption>机房剖面。主脑位于房间中轴，中央台座两侧留有移动空间。</figcaption></figure></div>
+  </section>
+  <section id="training">
+    <p class="h-sign" lang="en">ONBOARDING</p>
+    <h2>营地叙事与动作教学</h2>
+    <p>营地是游戏里最早能自由活动的地方。我在残破的建筑框架里摆了病床、隔板和临时柜台，透过空出来的墙面还能看到外面的断楼。病房交代主角获救的背景，剑士所在的柜台承担武器和操作教学。</p>
+    <div class="pair"><figure><button type="button" class="zoom" data-image="assets/overthrow-frame-0.webp" data-caption="病床、隔板和营地成员。黄色标记与人物头顶对齐。" aria-label="放大查看病床、隔板和营地成员。黄色标记与人物头顶对齐。"><img width="1280" height="720" loading="lazy" decoding="async" src="assets/overthrow-frame-0.webp" alt="病床、隔板和营地成员。黄色标记与人物头顶对齐。"><span class="zoom-hint">查看大图</span></button><figcaption>病床、隔板和营地成员。黄色标记与人物头顶对齐。</figcaption></figure>
+<figure><button type="button" class="zoom" data-image="assets/overthrow-frame-1.webp" data-caption="柜台前的空地。边缘的木箱划出了可以试招的范围。" aria-label="放大查看柜台前的空地。边缘的木箱划出了可以试招的范围。"><img width="1280" height="720" loading="lazy" decoding="async" src="assets/overthrow-frame-1.webp" alt="柜台前的空地。边缘的木箱划出了可以试招的范围。"><span class="zoom-hint">查看大图</span></button><figcaption>柜台前的空地。边缘的木箱划出了可以试招的范围。</figcaption></figure></div>
+    <div class="plate"><figure><button type="button" class="zoom" data-image="ot-training.webp" data-caption="攻击用 X，闪避用 B。白色刀光标出这一击的方向。" aria-label="放大查看攻击用 X，闪避用 B。白色刀光标出这一击的方向。"><img width="1440" height="810" loading="lazy" decoding="async" src="ot-training.webp" alt="攻击用 X，闪避用 B。白色刀光标出这一击的方向。"><span class="zoom-hint">查看大图</span></button><figcaption>攻击用 X，闪避用 B。白色刀光标出这一击的方向。</figcaption></figure><div><h3>对话结束后的试招空间</h3><p>我把领武器和试招放在同一个镜头里。对话结束，屏幕下方的对话框收起，剑士上方出现两个按键。这个位置没有敌人打断，便于看清一次挥砍的范围和一次闪避的位移。</p></div></div>
+    <a class="watch-part" data-watch="ot-training" href="ot-training.mp4"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M10 7.8v8.4l6-4.2z" fill="currentColor" stroke="none"/></svg>回看营地教学</a>
+  </section>
+  <section id="design">
+    <p class="h-sign" lang="en">LEVEL COMPOSITION</p>
+    <h2>森林与废墟的横版构图</h2>
+    <p>场景有纵深，角色的主要移动却沿画面横向展开。搭建时我会把视角切回游戏镜头，检查山坡接缝、前景遮挡和角色的脚底位置。编辑器里能看清的通路，换到侧面容易跟后排的残墙重叠。</p>
+    <figure><button type="button" class="zoom" data-image="ot-layout.webp" data-caption="森林正视图。倾斜楼体压低了上方轮廓，树木之间留出一条起伏的横向通路。" aria-label="放大查看森林正视图。倾斜楼体压低了上方轮廓，树木之间留出一条起伏的横向通路。"><img width="1720" height="815" loading="lazy" decoding="async" src="ot-layout.webp" alt="森林正视图。倾斜楼体压低了上方轮廓，树木之间留出一条起伏的横向通路。"><span class="zoom-hint">查看大图</span></button><figcaption>森林正视图。倾斜楼体压低了上方轮廓，树木之间留出一条起伏的横向通路。</figcaption></figure>
+    <div class="pair"><figure><button type="button" class="zoom" data-image="ot-forest.webp" data-caption="树干上的红色箭头与坡面同向。角色仍处在画面较亮的一侧。" aria-label="放大查看树干上的红色箭头与坡面同向。角色仍处在画面较亮的一侧。"><img width="1440" height="810" loading="lazy" decoding="async" src="ot-forest.webp" alt="树干上的红色箭头与坡面同向。角色仍处在画面较亮的一侧。"><span class="zoom-hint">查看大图</span></button><figcaption>树干上的红色箭头与坡面同向。角色仍处在画面较亮的一侧。</figcaption></figure>
+<figure><button type="button" class="zoom" data-image="ot-fence.webp" data-caption="警告牌在铁丝网前，能透过网眼看到角色和后方地形。" aria-label="放大查看警告牌在铁丝网前，能透过网眼看到角色和后方地形。"><img width="1800" height="1012" loading="lazy" decoding="async" src="ot-fence.webp" alt="警告牌在铁丝网前，能透过网眼看到角色和后方地形。"><span class="zoom-hint">查看大图</span></button><figcaption>警告牌在铁丝网前，能透过网眼看到角色和后方地形。</figcaption></figure></div>
+    <div class="two-ways"><div><h3>森林 · 路标与前景</h3><p>我把方向信息留在树干和指示牌上。靠近警戒线时，铁丝网横跨整个画面，警告牌集中在下沿。角色经过时，网格还能透出身体和武器的轮廓。</p></div><div><h3>旧日城 · 远景与脚下</h3><p>进入废墟后，背景换成高楼、桥墩和断开的楼板。大块建筑负责表现城市的尺度，角色身边的小木箱和坡面边缘才是判断跳跃距离的参照。</p></div></div>
+    <div class="pair"><figure><button type="button" class="zoom" data-image="assets/overthrow-frame-2.webp" data-caption="废墟入口。前景的箱子与人物在同一高度，楼体退到远处。" aria-label="放大查看废墟入口。前景的箱子与人物在同一高度，楼体退到远处。"><img width="1280" height="720" loading="lazy" decoding="async" src="assets/overthrow-frame-2.webp" alt="废墟入口。前景的箱子与人物在同一高度，楼体退到远处。"><span class="zoom-hint">查看大图</span></button><figcaption>废墟入口。前景的箱子与人物在同一高度，楼体退到远处。</figcaption></figure>
+<figure><button type="button" class="zoom" data-image="assets/overthrow-city.webp" data-caption="近处的人形机械敌人。明亮的装甲和黄色面部在灰色楼群前更醒目。" aria-label="放大查看近处的人形机械敌人。明亮的装甲和黄色面部在灰色楼群前更醒目。"><img width="1900" height="1069" loading="lazy" decoding="async" src="assets/overthrow-city.webp" alt="近处的人形机械敌人。明亮的装甲和黄色面部在灰色楼群前更醒目。"><span class="zoom-hint">查看大图</span></button><figcaption>近处的人形机械敌人。明亮的装甲和黄色面部在灰色楼群前更醒目。</figcaption></figure></div>
+    <a class="watch-part" data-watch="ot-forest" href="ot-forest.mp4"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M10 7.8v8.4l6-4.2z" fill="currentColor" stroke="none"/></svg>回看森林关卡</a>
+  </section>
+  <section id="gallery">
+    <p class="h-sign" lang="en">PIXEL ANIMATION</p>
+    <h2>像素角色与敌人动作</h2>
+    <p>主角的黑斗篷在深色场景里容易和背景连在一起。我把刀光画成亮白色，让挥砍方向在动作最快的几帧里也能辨认。敌人则靠轮廓区分，小型机械贴地活动，人形追击者的上身明显高于主角。</p>
+    <figure><button type="button" class="zoom" data-image="ot-actors.webp" data-caption="Aseprite 角色与动作设定。左侧是主角和抵抗军成员，右侧是主脑、巡逻者与追击者。" aria-label="放大查看Aseprite 角色与动作设定。左侧是主角和抵抗军成员，右侧是主脑、巡逻者与追击者。"><img width="2350" height="1148" loading="lazy" decoding="async" src="ot-actors.webp" alt="Aseprite 角色与动作设定。左侧是主角和抵抗军成员，右侧是主脑、巡逻者与追击者。"><span class="zoom-hint">查看大图</span></button><figcaption>Aseprite 角色与动作设定。左侧是主角和抵抗军成员，右侧是主脑、巡逻者与追击者。</figcaption></figure>
+    <div class="plate"><figure><button type="button" class="zoom" data-image="ot-states.webp" data-caption="原展板中的敌人行为图。左为追击者，右为主脑。" aria-label="放大查看原展板中的敌人行为图。左为追击者，右为主脑。"><img width="2100" height="946" loading="lazy" decoding="async" src="ot-states.webp" alt="原展板中的敌人行为图。左为追击者，右为主脑。"><span class="zoom-hint">查看大图</span></button><figcaption>原展板中的敌人行为图。左为追击者，右为主脑。</figcaption></figure><div><h3>追击者与主脑的动作状态</h3><p>追击者有待机、巡逻和追击三种状态。敌人从沿路移动改为朝角色逼近，玩家可以从双方距离的变化判断危险。</p><p>主脑的画面变化集中在核心。平时保持悬浮，受击时变红，战斗结束后碎块从中心向外散开。</p></div></div>
+  </section>
+  <section id="retry">
+    <p class="h-sign" lang="en">CHECKPOINTS</p>
+    <h2>存档机与战败重试</h2>
+    <div class="plate"><figure><button type="button" class="zoom" data-image="ot-save.webp" data-caption="废墟存档点。一排倒伏的机器旁，仍在工作的终端亮着 Y SAVE。" aria-label="放大查看废墟存档点。一排倒伏的机器旁，仍在工作的终端亮着 Y SAVE。"><img width="1800" height="1012" loading="lazy" decoding="async" src="ot-save.webp" alt="废墟存档点。一排倒伏的机器旁，仍在工作的终端亮着 Y SAVE。"><span class="zoom-hint">查看大图</span></button><figcaption>废墟存档点。一排倒伏的机器旁，仍在工作的终端亮着 Y SAVE。</figcaption></figure><div><h3>可用终端的辨识</h3><p>废墟里摆了几台同类机器，只有一台保持直立并显示交互提示。完整录像 06:28 附近，角色接触存档机时，生命值由 40% 恢复到 100%。</p></div></div>
+    <p>存档机还决定了一次失败要重跑多远。片段里，人形机械击倒主角后，屏幕显示 LOST CONNECTION。选择 RECONNECT，角色回到终端附近，再次接触的是前面那只小型机械，后面才是人形敌人。</p>
+    <div class="pair"><figure><button type="button" class="zoom" data-image="ot-retry.webp" data-caption="刀光和敌人的红色受击反馈。重试时仍需应对前一组小型敌人。" aria-label="放大查看刀光和敌人的红色受击反馈。重试时仍需应对前一组小型敌人。"><img width="1440" height="810" loading="lazy" decoding="async" src="ot-retry.webp" alt="刀光和敌人的红色受击反馈。重试时仍需应对前一组小型敌人。"><span class="zoom-hint">查看大图</span></button><figcaption>刀光和敌人的红色受击反馈。重试时仍需应对前一组小型敌人。</figcaption></figure>
+<figure><button type="button" class="zoom" data-image="ot-capture.webp" data-caption="城郊检查点的剧情围捕。这一幕接入主脑对话，和普通战败的处理不同。" aria-label="放大查看城郊检查点的剧情围捕。这一幕接入主脑对话，和普通战败的处理不同。"><img width="1800" height="1012" loading="lazy" decoding="async" src="ot-capture.webp" alt="城郊检查点的剧情围捕。这一幕接入主脑对话，和普通战败的处理不同。"><span class="zoom-hint">查看大图</span></button><figcaption>城郊检查点的剧情围捕。这一幕接入主脑对话，和普通战败的处理不同。</figcaption></figure></div>
+    <a class="watch-part" data-watch="ot-retry" href="ot-retry.mp4"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M10 7.8v8.4l6-4.2z" fill="currentColor" stroke="none"/></svg>回看战斗重试</a>
+  </section>
+  <section id="finale">
+    <p class="h-sign" lang="en">BOSS ENCOUNTER</p>
+    <h2>主脑战与双结局</h2>
+    <p>机房的镜头围绕中央台座展开。主脑悬在仿生人的正上方，左右两侧留出地面通道。同一处空间要容纳对话和战斗，因此我把重要信息放在不同的画面高度。</p>
+    <div class="pair"><figure><button type="button" class="zoom" data-image="ot-choice.webp" data-caption="对话阶段。主脑提出邀请，两个选项出现在画面下方。" aria-label="放大查看对话阶段。主脑提出邀请，两个选项出现在画面下方。"><img width="1920" height="1080" loading="lazy" decoding="async" src="ot-choice.webp" alt="对话阶段。主脑提出邀请，两个选项出现在画面下方。"><span class="zoom-hint">查看大图</span></button><figcaption>对话阶段。主脑提出邀请，两个选项出现在画面下方。</figcaption></figure>
+<figure><button type="button" class="zoom" data-image="assets/overthrow-game-boss.webp" data-caption="战斗阶段。底部改为主脑血条，追击者进入地面通道。" aria-label="放大查看战斗阶段。底部改为主脑血条，追击者进入地面通道。"><img width="1900" height="1069" loading="lazy" decoding="async" src="assets/overthrow-game-boss.webp" alt="战斗阶段。底部改为主脑血条，追击者进入地面通道。"><span class="zoom-hint">查看大图</span></button><figcaption>战斗阶段。底部改为主脑血条，追击者进入地面通道。</figcaption></figure></div>
+    <h3>跳斩与落点</h3>
+    <p>主脑高于地面挥砍的范围，攻击它需要起跳。跳到最高点时容易看清核心的受击变色，但地面的追击者还在移动。片段里连续几次跳斩的起点都略有偏移，这几步横移同时决定了能否砍中，以及落地时会不会撞上追兵。</p>
+    <a class="watch-part" data-watch="ot-core" href="ot-core.mp4"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M10 7.8v8.4l6-4.2z" fill="currentColor" stroke="none"/></svg>回看主脑战</a>
+    <div class="plate"><figure><button type="button" class="zoom" data-image="ot-flow.webp" data-caption="项目展板中的剧情流程和结局分支。" aria-label="放大查看项目展板中的剧情流程和结局分支。"><img width="2000" height="2066" loading="lazy" decoding="async" src="ot-flow.webp" alt="项目展板中的剧情流程和结局分支。"><span class="zoom-hint">查看大图</span></button><figcaption>项目展板中的剧情流程和结局分支。</figcaption></figure><div><h3>同一段流程的两种结局</h3><p>拒绝邀请后进入主脑战。击败主脑，抵抗军交给仿生人的任务完成，对应 TRUE END。</p><p>接受邀请会跳过主脑战。主角成为主脑口中的「救世主」，也接受了它以消灭智慧生命来拯救人类的逻辑，对应 BAD END。</p></div></div>
+  </section>
+  <section id="download">
+    <p class="h-sign" lang="en">PLAY THE DEMO</p>
+    <h2>试玩版与项目展板</h2>
+    <div class="plate"><figure><button type="button" class="zoom" data-image="assets/overthrow-poster.webp" data-caption="完整项目展板。包含世界观、场景搭建、角色设定与双结局流程。" aria-label="放大查看完整项目展板。包含世界观、场景搭建、角色设定与双结局流程。"><img width="2200" height="3666" loading="lazy" decoding="async" src="assets/overthrow-poster.webp" alt="完整项目展板。包含世界观、场景搭建、角色设定与双结局流程。"><span class="zoom-hint">查看大图</span></button><figcaption>完整项目展板。包含世界观、场景搭建、角色设定与双结局流程。</figcaption></figure><div><h3>OVERTHROW · 独立 Demo</h3><p>试玩版保存在百度网盘，提取码为 3jdu。B 站完整演示包含营地剧情、森林探索、旧日城战斗和主脑战。</p></div></div>
+    <div class="h-actions"><a href="https://www.bilibili.com/video/BV1Vi421Q7CY/" target="_blank" rel="noopener" class="trial">B 站完整视频 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" aria-hidden="true"><path d="M5 19 19 5 M6 5h13v13"/></svg></a><a class="b-slot" target="_blank" rel="noopener" href="https://pan.baidu.com/s/1uefYPcbbGcqw0G5BgDoRWQ?pwd=3jdu">下载 Demo · 3jdu ↗</a><a class="text-link" href="#play">回看片段</a></div>
+  </section>
+ </article>
+</div>
+<a class="next-project" href="forest.html"><span class="micro">下一件作品 · 实验 Demo</span><strong>FOREST/PATHS</strong></a>
 </main>
 <footer><span>© 2026 雷洋 / REX</span><a href="#top">返回顶部</a></footer>
 <dialog id="lightbox" aria-label="图片放大查看"><div class="lightbox-bar"><span id="imageCaption"></span><a id="originalImage" target="_blank" rel="noopener">打开原图</a><button id="closeImage" aria-label="关闭图片">关闭 ×</button></div><div class="lightbox-scroll"><img id="largeImage" alt=""></div></dialog><div class="toast" role="status" aria-live="polite" id="toast"></div>
 <script src="app.js?v=11"></script>
+<script src="hollow.js?v=14"></script>
 </body></html>

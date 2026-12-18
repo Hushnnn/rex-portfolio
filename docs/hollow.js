@@ -63,14 +63,17 @@
       cleanUp();
       current = index;
       video.pause();
-      video.poster = 'hollow-' + control.dataset.clip + '.webp';
-      video.src = 'hollow-' + control.dataset.clip + '.mp4?v=13';
-      video.setAttribute('aria-label','地下空洞 · ' + control.querySelector('span').textContent);
+      video.poster = control.dataset.poster || 'hollow-' + control.dataset.clip + '.webp';
+      video.src = control.dataset.src || 'hollow-' + control.dataset.clip + '.mp4?v=13';
+      video.setAttribute('aria-label',(video.dataset.project || '地下空洞') + ' · ' + control.querySelector('span').textContent);
       fallback.href = video.src;
       fallback.hidden = true;
       start.hidden = false;
       video.load();
-      notes.forEach((el, i) => el.hidden = i !== index);
+      notes.forEach((el, i) => {
+        el.hidden = i !== index;
+        if (el.hidden) el.querySelector('[aria-current]')?.removeAttribute('aria-current');
+      });
       chapters.forEach((el, i) => el.setAttribute('aria-pressed', String(i === index)));
       document.querySelector('.film-kind span').textContent = String(index+1).padStart(2,'0') + ' / ' + String(chapters.length).padStart(2,'0');
       mark();

@@ -3,19 +3,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#101312">
-<meta name="description" content="雷洋 Rex 的《黄昏血族》网测版地图拆解。结合洛安荣的空间标注和实机录像，分析屋顶视野、资源分布与仪式场争夺。">
-<title>黄昏血族 · 网测版地图拆解 | 雷洋 REX</title>
+<meta name="description" content="雷洋 Rex 的《黄昏血族》网测版拆解。用地图标注和对局录像分析洛安荣的垂直路线、资源分布、积分淘汰与仪式场争夺。">
+<title>黄昏血族 · 地图拆解 | 雷洋 REX</title>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=11"></head>
-<body id="top"><a class="skip" href="#main">跳转至内容</a>
+<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="hollow.css?v=14">
+</head>
+<body id="top" class="hollow case-study duskbloods"><a class="skip" href="#main">跳转至内容</a>
 <header class="nav">
-  <a class="brand" href="index.html" aria-label="雷洋 Rex 首页">
+  <div class="identity"><a class="brand" href="index.html" aria-label="雷洋 Rex 首页">
     <svg aria-hidden="true" viewBox="0 0 46 36" width="46" height="36" fill="currentColor">
       <path d="M6 1h26l8 8v9l-7 7H23l13 10H24L11 24l1-6h17l3-3v-4l-3-3H5z"/>
       <path d="M4 12h8L8 35H0zM41 28h5l-1.2 7h-5z" fill="var(--signal)"/>
     </svg>
     <span>雷洋 <b>REX</b></span>
-  </a>
+  </a><span class="discipline">游戏关卡策划</span></div>
   <nav aria-label="主导航">
     <a href="index.html#work">作品</a>
     <a href="index.html#about">关于我</a>
@@ -23,101 +25,119 @@
     <a href="index.html#games">游戏经历</a>
     <a href="index.html#contact">联系</a>
   </nav>
+  <a class="cv" href="assets/rex-resume.pdf" download="雷洋-游戏关卡策划-个人简历.pdf"><svg width="17" height="19" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 1h9l5 5v13H2zM11 1v5h5M5.5 10h7M5.5 14h5"/></svg>下载简历</a>
 </header>
-<main id="main" class="dusk-study">
-  <section class="analysis-header">
-    <div class="analysis-heading">
-      <a class="back-link" href="index.html#work">返回作品集</a>
-      <span class="project-kind detail-kind">拆解分析</span>
-      <h1>黄昏血族<span>THE DUSKBLOODS</span></h1>
-      <p class="analysis-subtitle">洛安荣地图设计拆解</p>
-      <div class="analysis-tags"><span>地图可读性</span><span>资源动线</span><span>据点争夺</span></div>
-    </div>
-    <div class="analysis-video">
-      <a href="#video" aria-label="在本页观看 09:26—11:00 地图分析片段"><img src="assets/dusk-cover.jpg" alt="黄昏血族网测版体验拆解视频封面" fetchpriority="high"><span class="watch-badge">观看分析片段 · 01:34</span></a>
-      <p>网测版地图分析 · 节选自原视频 09:26—11:00</p>
-    </div>
+<main id="main">
+<section class="projection" id="play" aria-labelledby="title">
+    <div class="film-heading"><div>
+ <p class="h-sign" lang="en">THE DUSKBLOODS</p><h1 id="title">黄昏血族</h1><p>网络测试版 · 洛安荣地图拆解 · PvPvE 动作竞技</p>
+ </div><div class="h-actions"><a href="https://www.bilibili.com/video/BV1ZYx56TEiY/" target="_blank" rel="noopener" class="trial">B 站完整视频 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" aria-hidden="true"><path d="M5 19 19 5 M6 5h13v13"/></svg></a></div></div>
+ <div class="cinema" id="video">
+  <div class="screen">
+   <video id="reel" data-project="黄昏血族" aria-label="黄昏血族 · 高处引导" src="du-terrace.mp4" controls playsinline preload="none" poster="assets/dusk-cover.jpg"><a href="du-terrace.mp4">查看第一段视频</a></video>
+   <button class="start-film" type="button" aria-label="播放视频讲解" hidden><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M10 7.8v8.4l6-4.2z" fill="currentColor" stroke="none"/></svg><span>播放视频讲解</span></button>
+   <a class="fallback" target="_blank" rel="noopener" href="du-terrace.mp4" hidden>在新窗口打开视频</a>
+  </div>
+  <div class="film-notes">
+   <div class="film-kind"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M10 7.8v8.4l6-4.2z" fill="currentColor" stroke="none"/></svg><h2>视频讲解</h2><span>01 / 04</span></div>
+   <div aria-live="polite"><div class="chapter-note" data-note="du-terrace">
+ <h3>街巷里的三处引导</h3><p>这段录像里，楼上的投掷物最先暴露了敌人的位置。街角的强敌和楼梯上的血袋翁，又分别影响了绕行和追击的方向。</p>
+ <div class="moments" aria-label="跳转至片段中的设计细节"><button type="button" data-at="0"><time>00:00</time>街道与楼梯</button><button type="button" data-at="4"><time>00:04</time>来自上层的投掷物</button><button type="button" data-at="28"><time>00:28</time>侧路强敌</button><button type="button" data-at="38"><time>00:38</time>楼梯上的血袋翁</button></div></div>
+<div class="chapter-note" data-note="du-space" hidden>
+ <h3>建筑间距与可达范围</h3><p>原视频 09:26–11:00。屋顶之间的距离拉开后，能连续落脚的位置逐渐减少。两张分区图标出了变化最明显的地带。</p>
+ <div class="moments" aria-label="跳转至片段中的设计细节"><button type="button" data-at="0"><time>00:00</time>建筑区与野外</button><button type="button" data-at="18"><time>00:18</time>建筑群的轮廓</button><button type="button" data-at="48"><time>00:48</time>开阔地与野外首领</button><button type="button" data-at="76"><time>01:16</time>街区边缘的落点</button></div></div>
+<div class="chapter-note" data-note="du-pickup" hidden>
+ <h3>高处的连续搜索路线</h3><p>我在图上标出几场对局里的拾取点，再对照屋顶与栈道的录像。高处既能观察街面，也少了许多需要停下辨认的岔口。</p>
+ <div class="moments" aria-label="跳转至片段中的设计细节"><button type="button" data-at="0"><time>00:00</time>资源点标注</button><button type="button" data-at="11"><time>00:11</time>屋顶与栈道</button><button type="button" data-at="21"><time>00:21</time>高处视野</button><button type="button" data-at="27"><time>00:27</time>通道与分岔</button></div></div>
+<div class="chapter-note" data-note="du-shrine" hidden>
+ <h3>誓柱的位置与争夺范围</h3><p>三处仪式场的地形不同。把誓柱的位置单独标出来，能看出相邻点位的间距，以及起誓时角色会暴露在哪些方向。</p>
+ <div class="moments" aria-label="跳转至片段中的设计细节"><button type="button" data-at="0"><time>00:00</time>三处仪式场</button><button type="button" data-at="8"><time>00:08</time>多点防守的距离</button><button type="button" data-at="16"><time>00:16</time>誓柱周围的空地</button><button type="button" data-at="26"><time>00:26</time>局部交战范围</button></div></div></div>
+  </div>
+  <div class="reel-picker" role="group" aria-label="选择视频片段" hidden><button type="button" aria-pressed="true" data-clip="du-terrace" data-src="du-terrace.mp4" data-poster="assets/dusk-cover.jpg" aria-controls="reel"><span>高处引导</span><small>00:53</small></button>
+<button type="button" aria-pressed="false" data-clip="du-space" data-src="assets/dusk-analysis-0926-1100.mp4" data-poster="assets/dusk-positive-space.png" aria-controls="reel"><span>街区边界</span><small>01:34</small></button>
+<button type="button" aria-pressed="false" data-clip="du-pickup" data-src="du-pickup.mp4" data-poster="du-pickup.webp" aria-controls="reel"><span>资源路线</span><small>00:48</small></button>
+<button type="button" aria-pressed="false" data-clip="du-shrine" data-src="du-shrine.mp4" data-poster="du-shrine.webp" aria-controls="reel"><span>仪式场</span><small>00:37</small></button></div>
+ </div>
+ <p class="film-credit">原视频节选　·　个人网测实录、点位标注与解说</p>
+ <noscript><a href="du-terrace.mp4">高处引导</a>　<a href="assets/dusk-analysis-0926-1100.mp4">街区边界</a>　<a href="du-pickup.mp4">资源路线</a>　<a href="du-shrine.mp4">仪式场</a></noscript>
+</section>
+<div class="atlas">
+ <aside aria-label="地图拆解目录">
+  <strong class="doc-head">地图拆解</strong>
+  <a href="#play">视频讲解</a><a href="#overview">屋顶视野</a><a href="#rules">积分与淘汰</a><a href="#space">地图分区</a><a href="#decisions">资源分布</a><a href="#ritual">仪式场</a><a href="#takeaways">间距推演</a>
+ </aside>
+ <article class="journal">
+  <section id="overview">
+    <p class="h-sign" lang="en">VERTICAL MOVEMENT</p>
+    <h2>洛安荣的屋顶与街巷</h2>
+    <p>网测时，我常在开局先用四连跳抢一处屋顶。站在街上，能看见最近的一盏灯，却看不见隔壁街也有人在往这边赶。换到屋顶，两个人离灯还有多远、附近有没有怪物，基本一眼就能判断。</p>
+    <div class="pair"><figure><button type="button" class="zoom" data-image="du-roof.webp" data-caption="高处视角。上下两层通道和街角的火光同时进入画面。" aria-label="放大查看高处视角。上下两层通道和街角的火光同时进入画面。"><img width="1536" height="864" loading="lazy" decoding="async" src="du-roof.webp" alt="高处视角。上下两层通道和街角的火光同时进入画面。"><span class="zoom-hint">查看大图</span></button><figcaption>高处视角。上下两层通道和街角的火光同时进入画面。</figcaption></figure>
+<figure><button type="button" class="zoom" data-image="du-street.webp" data-caption="近处的墙和楼梯把街道切成几段，转角外的情况很难判断。" aria-label="放大查看近处的墙和楼梯把街道切成几段，转角外的情况很难判断。"><img width="1536" height="864" loading="lazy" decoding="async" src="du-street.webp" alt="近处的墙和楼梯把街道切成几段，转角外的情况很难判断。"><span class="zoom-hint">查看大图</span></button><figcaption>近处的墙和楼梯把街道切成几段，转角外的情况很难判断。</figcaption></figure></div>
+    <p>《黄昏血族》允许蓄力跳、连续跳跃和空中闪避。高低差因此有了两种用途。人在高处时，可以沿屋脊横向换区。看准某个得分点后，也可以直接下落，省去街面绕路的时间。落地的代价是暂时失去对相邻街区的视野。</p>
+    <h3>楼梯周围的敌人配置</h3>
+    <div class="pair"><figure><button type="button" class="zoom" data-image="du-flame.webp" data-caption="火焰落在街面，攻击来自比角色更高的位置。" aria-label="放大查看火焰落在街面，攻击来自比角色更高的位置。"><img width="1536" height="864" loading="lazy" decoding="async" src="du-flame.webp" alt="火焰落在街面，攻击来自比角色更高的位置。"><span class="zoom-hint">查看大图</span></button><figcaption>火焰落在街面，攻击来自比角色更高的位置。</figcaption></figure>
+<figure><button type="button" class="zoom" data-image="du-stairs.webp" data-caption="黄色箭头标出左侧的强敌，楼梯在另一侧。" aria-label="放大查看黄色箭头标出左侧的强敌，楼梯在另一侧。"><img width="1536" height="864" loading="lazy" decoding="async" src="du-stairs.webp" alt="黄色箭头标出左侧的强敌，楼梯在另一侧。"><span class="zoom-hint">查看大图</span></button><figcaption>黄色箭头标出左侧的强敌，楼梯在另一侧。</figcaption></figure></div>
+    <p>我把同一段录像倒回去看了几次。上层敌人投下火焰，先把镜头引向楼上。左边的强敌让贴墙直行变得危险。右边楼梯上还有能强化技能的血袋翁，追击它就有了额外收益。三处布置分别影响视线、行进方向和停留时间。</p>
+    <a class="watch-part" data-watch="du-terrace" href="du-terrace.mp4"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M10 7.8v8.4l6-4.2z" fill="currentColor" stroke="none"/></svg>回看高处引导</a>
   </section>
-  <div class="project-spec">
-    <div><span>游戏类型</span>多人动作竞技 · PvPvE</div>
-    <div><span>版本</span>网络测试版</div>
-    <div><span>个人工作</span>地图标注、视频讲解与撰稿</div>
-    <div><span>分析对象</span>洛安荣的屋顶、街区与仪式场</div>
-  </div>
-  <div class="detail-layout">
-    <aside aria-label="拆解章节">
-      <a href="#overview">屋顶视野</a>
-      <a href="#rules">积分与淘汰规则</a>
-      <a href="#video">分析片段 · 01:34</a>
-      <a href="#space">建筑区与野外</a>
-      <a href="#decisions">资源分布</a>
-      <a href="#ritual">仪式场争夺</a>
-      <a href="#takeaways">誓柱间距推演</a>
-      <a href="https://www.bilibili.com/video/BV1ZYx56TEiY/" target="_blank" rel="noopener">B 站完整视频</a>
-    </aside>
-    <div class="detail-body">
-      <section id="overview">
-        <h2>四连跳与屋顶视野</h2>
-        <p class="lead">在我记录的网测对局里，许多玩家开局就用四连跳抢占屋顶。街道两侧的建筑遮住了相邻街区，屋顶视野则能覆盖几条街的资源点、怪物和其他玩家。</p>
-        <p class="study-text">以街上的积分灯为例。屋顶能同时看见灯和附近的对手，便于比较双方的距离。对手更近时，我通常会保留高度优势，转向相邻街区搜索。</p>
-        <p class="caption">分析依据为个人网测记录与视频稿，点位标注可能存在偏差，结论仅针对网测版。</p>
-      </section>
-      <section id="rules">
-        <h2>对局阶段与美德积分规则</h2>
-        <figure class="analysis-figure"><button class="zoom" data-image="assets/dusk-stages.png" data-caption="网测对局流程 · 三轮搜图与最终决战" aria-label="放大查看 · 网测对局流程 · 三轮搜图与最终决战"><img src="assets/dusk-stages.png" width="2560" height="1440" alt="网测对局流程 · 三轮搜图与最终决战" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>网测对局流程 · 三轮搜图与最终决战</figcaption></figure>
-        <div class="study-reading"><span>晋级规则</span><p>网测版每局 8 人，以「美德」计分。第一阶段持续 6 分钟，全员晋级。第二、第三阶段结束时，按美德排名分别淘汰末尾 2 人和 3 人。剩余 3 人进入决战，最后存活者获胜。</p></div>
-        <p class="study-text">前三个阶段允许复活，阵亡的主要代价是赶路和搜索耗时。积分排名影响资源选择。排名靠前时，我会优先利用血袋翁强化技能，为决战做准备。接近淘汰线时，能直接得分的灯更重要。</p>
-      </section>
-      <section id="video">
-        <h2>地图分析片段 · 街区边界与建筑间距</h2>
-        <p class="lead">片段对照了地图标注和屋顶视角。街区边缘的楼间距逐渐增大，连续的落脚点和可供藏身的掩体也随之减少。</p>
-        <video controls playsinline preload="none" poster="assets/dusk-positive-space.png" aria-label="黄昏血族地图正负空间分析，时长 1 分 34 秒"><source src="assets/dusk-analysis-0926-1100.mp4" type="video/mp4">你的浏览器不支持视频播放。<a href="assets/dusk-analysis-0926-1100.mp4">下载分析片段</a></video>
-        <div class="video-context"><p>原视频 09:26—11:00 · 时长 1 分 34 秒</p><a href="https://www.bilibili.com/video/BV1ZYx56TEiY/" target="_blank" rel="noopener">在 B 站观看完整拆解</a></div>
-      </section>
-      <section id="space">
-        <h2>建筑区与野外的空间对比</h2>
-        <p class="lead">图中「正空间」指建筑群，「负空间」指建筑之间的大片开阔地。我按掩体分布、资源密度和视野范围对比了这两类区域。</p>
-        <article class="study-block">
-          <div class="study-label"><h3>建筑区的高处通路与街巷掩体</h3></div>
-          <figure class="analysis-figure"><button class="zoom" data-image="assets/dusk-positive-space.png" data-caption="正空间 · 教堂、钟楼与住宅区的高处通路" aria-label="放大查看 · 正空间 · 教堂、钟楼与住宅区的高处通路"><img src="assets/dusk-positive-space.png" width="2560" height="1440" alt="正空间 · 教堂、钟楼与住宅区的高处通路" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>正空间 · 教堂、钟楼与住宅区的高处通路</figcaption></figure>
-          <div class="study-reading"><span>搜索路线</span><p>相邻建筑的布局常呈对称关系，楼梯位置容易预判。屋顶之间能连续跳跃，街巷里的窗台和断墙可以切断对手视线。加上资源点密集，这一区域适合反复搜索。</p></div>
-        </article>
-        <article class="study-block">
-          <div class="study-label"><h3>野外的视野暴露与首领收益</h3></div>
-          <figure class="analysis-figure"><button class="zoom" data-image="assets/dusk-negative-space.png" data-caption="负空间 · 湖边、平地与野外 Boss 的位置" aria-label="放大查看 · 负空间 · 湖边、平地与野外 Boss 的位置"><img src="assets/dusk-negative-space.png" width="2560" height="1440" alt="负空间 · 湖边、平地与野外 Boss 的位置" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>负空间 · 湖边、平地与野外 Boss 的位置</figcaption></figure>
-          <div class="study-reading"><span>停留风险</span><p>湖边和平地补给稀疏，周围屋顶的玩家很容易观察到地面动向。前期我通常只把这里当作通道。第二、第三阶段完成部分技能强化后，野外 Boss 提供的额外美德才值得我冒险停留。</p></div>
-        </article>
-      </section>
-      <section id="decisions">
-        <h2>资源分布与搜索动线</h2>
-        <figure class="analysis-figure"><button class="zoom" data-image="assets/dusk-resources-map.png" data-caption="资源点分布 · 屋顶、高层通道和栈道沿线的拾取物" aria-label="放大查看 · 资源点分布 · 屋顶、高层通道和栈道沿线的拾取物"><img src="assets/dusk-resources-map.png" width="2560" height="1440" alt="资源点分布 · 屋顶、高层通道和栈道沿线的拾取物" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>资源点分布 · 屋顶、高层通道和栈道沿线的拾取物</figcaption></figure>
-        <div class="map-key" aria-label="资源点图例"><span><i class="key-dot"></i>道具 / 小灯等资源</span><span><i class="key-triangle"></i>血袋翁</span><span><i class="key-star">★</i>技能点 / 大灯点</span></div>
-        <p class="lead">我标注的资源点有不少集中在屋顶、高层通道和栈道沿线。这些路线分岔少，玩家可以在收集补给的同时观察街面。</p>
-        <p class="study-text">祭坛、王座和空地中央常有重要道具。拾取物的亮光在远处就清晰可见，玩家有时间估算取物距离和暴露风险，再决定是否放弃高处视野。</p>
-      </section>
-      <section id="ritual">
-        <h2>仪式场的计分与据点争夺</h2>
-        <p class="lead">第二、第三阶段临近结算时，仪式场提供两种追分机会。向誓柱起誓可获得「誓约之美德」，誓约被对手覆盖后，相应分数也会失去。「剑之美德」则只奖励在仪式场内击败其他玩家的行为。</p>
-        <figure class="analysis-figure"><button class="zoom" data-image="assets/dusk-ritual-map.png" data-caption="仪式场分布 · 不同场次的誓柱位置与间距" aria-label="放大查看 · 仪式场分布 · 不同场次的誓柱位置与间距"><img src="assets/dusk-ritual-map.png" width="2560" height="1440" alt="仪式场分布 · 不同场次的誓柱位置与间距" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>仪式场分布 · 不同场次的誓柱位置与间距</figcaption></figure>
-        <div class="study-reading"><span>誓柱间距</span><p>在我记录的几场对局里，相邻誓柱的间距较大。转移到第二处的时间，足够对手接近第一处。即使另一根誓柱无人防守，单人也很难同时保住两处的分数。</p></div>
-        <ol class="decision-chain">
-          <li><strong>积分缺口</strong><p>剩余时间与晋级分差决定争点的必要性。沿途收集的灯足够晋级时，争点的收益有限。</p></li>
-          <li><strong>进场视野</strong><p>誓柱附近有局部遮挡，外围空地却暴露在高处视野内。进场风险主要集中在这段空地。</p></li>
-          <li><strong>起誓时机</strong><p>守方可以打断起誓。对手紧盯誓柱时，进攻方可以先交战，也可以转向防守较弱的点位。</p></li>
-        </ol>
-      </section>
-      <section id="takeaways">
-        <h2>誓柱间距与回防时间推演</h2>
-        <p class="lead">缩短誓柱间距，可能让一名守方同时控制两个点位。领先者的防守范围扩大，落后者绕开正面交战、从另一处追分的机会就会减少。</p>
-        <p class="study-text">四连跳能缩短转点时间，单看俯视图上的距离容易高估回防成本。白盒验证可以对比两项用时，一项是守方在两根誓柱之间的回防时间，另一项是攻方从掩体出发到完成起誓的时间。</p>
-        <div class="download-row"><a class="solid-link" href="https://www.bilibili.com/video/BV1ZYx56TEiY/" target="_blank" rel="noopener">观看完整拆解视频</a><a class="text-link" href="#video">回看片段</a></div>
-        <p class="caption">文中的标注和分析由我整理。游戏名称、地图与画面归原权利方所有。</p>
-      </section>
-    </div>
-  </div>
-  <a class="next-project" href="overthrow.html"><span class="micro">下一件作品 · 独立 Demo</span><strong>OVERTHROW</strong></a>
+  <section id="rules">
+    <p class="h-sign" lang="en">MATCH STRUCTURE</p>
+    <h2>八人对局的积分与淘汰</h2>
+    <p>网测版用「美德」记录积分。前三轮允许复活，阵亡损失的主要是搜索和赶路时间。前三名进入决战后，胜负才由最后的存活者决定。</p>
+    <div class="plate"><figure><button type="button" class="zoom" data-image="assets/dusk-stages.png" data-caption="原视频流程图。三轮搜图后进入三人决战。" aria-label="放大查看原视频流程图。三轮搜图后进入三人决战。"><img width="2560" height="1440" loading="lazy" decoding="async" src="assets/dusk-stages.png" alt="原视频流程图。三轮搜图后进入三人决战。"><span class="zoom-hint">查看大图</span></button><figcaption>原视频流程图。三轮搜图后进入三人决战。</figcaption></figure><div><h3>晋级线与角色强度</h3><p>同一座血袋翁密集的街区，在不同排名下对我的吸引力完全不同。排名靠前时，我愿意多花时间强化技能。接近淘汰线时，沿路几盏能直接得分的灯往往更重要。</p></div></div>
+    <ol class="sequence"><li><b>第一阶段 · 6 分钟</b>8 人搜图，全员晋级。优先积累经验、强化技能。</li><li><b>第二阶段 · 6 分钟</b>按美德排名淘汰末尾 2 人，剩 6 人。</li><li><b>第三阶段 · 5 分钟</b>再淘汰 3 人，积分前三名获得决战资格。</li><li><b>决战 · 最长 10 分钟</b>每人有两条命，最后存活者获胜。</li></ol>
+    <p>搜图时也有两笔容易混淆的收益。击败野外首领能拿到「讨伐之美德」，而击败其他玩家要在仪式场内才计入「剑之美德」。同一场遭遇战，交战地点可能直接改变它对晋级的价值。</p>
+  </section>
+  <section id="space">
+    <p class="h-sign" lang="en">MAP STRUCTURE</p>
+    <h2>建筑密度与街区边界</h2>
+    <p>我按能否连续借助建筑移动，把洛安荣分成两类空间。图上蓝色的「正空间」是成片的建筑群，红色的「负空间」是楼群之间的湖边、平地和通道。这个分法主要看可落脚的位置和遮挡关系。</p>
+    <div class="maps"><div class="map-picker" role="group" hidden aria-label="切换图示"><button type="button" aria-pressed="true">地图全貌</button><button type="button" aria-pressed="false">建筑区</button><button type="button" aria-pressed="false">开阔地</button></div>
+<figure><button type="button" class="zoom" data-image="assets/dusk-map.png" data-caption="洛安荣原图。教堂、住宅区与湖面之间有明显的疏密变化。" aria-label="放大查看洛安荣原图。教堂、住宅区与湖面之间有明显的疏密变化。"><img width="716" height="638" loading="lazy" decoding="async" src="assets/dusk-map.png" alt="洛安荣原图。教堂、住宅区与湖面之间有明显的疏密变化。"><span class="zoom-hint">查看大图</span></button><figcaption>洛安荣原图。教堂、住宅区与湖面之间有明显的疏密变化。</figcaption></figure>
+<figure><button type="button" class="zoom" data-image="assets/dusk-positive-space.png" data-caption="建筑群标注。教堂、钟楼和住宅区有连续的高处通路。" aria-label="放大查看建筑群标注。教堂、钟楼和住宅区有连续的高处通路。"><img width="2560" height="1440" loading="lazy" decoding="async" src="assets/dusk-positive-space.png" alt="建筑群标注。教堂、钟楼和住宅区有连续的高处通路。"><span class="zoom-hint">查看大图</span></button><figcaption>建筑群标注。教堂、钟楼和住宅区有连续的高处通路。</figcaption></figure>
+<figure><button type="button" class="zoom" data-image="assets/dusk-negative-space.png" data-caption="开阔地标注。红圈标出部分野外首领的位置。" aria-label="放大查看开阔地标注。红圈标出部分野外首领的位置。"><img width="2560" height="1440" loading="lazy" decoding="async" src="assets/dusk-negative-space.png" alt="开阔地标注。红圈标出部分野外首领的位置。"><span class="zoom-hint">查看大图</span></button><figcaption>开阔地标注。红圈标出部分野外首领的位置。</figcaption></figure></div>
+    <div class="two-ways"><div><h3>建筑区 · 短距离转移</h3><p>相邻建筑常有相似的楼梯和窗台。熟悉一栋楼后，另一栋楼的上层入口大致可推断。被追击时，一段断墙就可能切断对方视线，争取下一次起跳的时间。</p></div><div><h3>野外 · 长距离暴露</h3><p>楼间距加大后，最近的落点可能只有地面。湖边补给稀疏，从屋顶又很容易看清地面的动向。前期我多半借道通过，等强化成形，再考虑为首领奖励停留。</p></div></div>
+    <p>拿屋顶间距作为分区依据，比单看建筑外形更直观。只要下一处屋檐还在跳跃范围内，搜索路线就能延续。哪怕对面仍有一栋楼，一旦中间缺了能落脚的平台，这条高处路线也就断了。</p>
+    <a class="watch-part" data-watch="du-space" href="assets/dusk-analysis-0926-1100.mp4"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M10 7.8v8.4l6-4.2z" fill="currentColor" stroke="none"/></svg>回看街区边界</a>
+    <p class="fig-note">保留原视频 09:26–11:00 的完整分析片段，时长 1 分 34 秒。</p>
+  </section>
+  <section id="decisions">
+    <p class="h-sign" lang="en">RESOURCE ROUTES</p>
+    <h2>资源刷新与搜索路线</h2>
+    <p>我把几局里见到的道具、小灯、血袋翁和大灯标在同一张图上。绿色点沿着屋顶、高层通道和栈道成串出现。即使只打算去远处的目标点，途中也有连续的拾取机会。</p>
+    <figure><button type="button" class="zoom" data-image="assets/dusk-resources-map.png" data-caption="个人网测点位记录。不同阶段的刷新会变化，图中标记不代表同一局内同时出现。" aria-label="放大查看个人网测点位记录。不同阶段的刷新会变化，图中标记不代表同一局内同时出现。"><img width="2560" height="1440" loading="lazy" decoding="async" src="assets/dusk-resources-map.png" alt="个人网测点位记录。不同阶段的刷新会变化，图中标记不代表同一局内同时出现。"><span class="zoom-hint">查看大图</span></button><figcaption>个人网测点位记录。不同阶段的刷新会变化，图中标记不代表同一局内同时出现。</figcaption></figure>
+    <div class="map-key" aria-label="资源点图例"><span><i class="key-dot"></i>道具 / 小灯等资源</span><span><i class="key-triangle"></i>血袋翁</span><span><i class="key-star">★</i>技能点 / 大灯点</span></div>
+    <h3>区域预览与临场取舍</h3>
+    <p>每一轮都用同一张地图，区域里集中的资源类型会变化。市街可能有更多能提供灯之美德的遗体，大桥一带可能集中刷新血袋翁。选出生区时我先看地图预览，落地后再从高处确认附近有没有竞争者。</p>
+    <div class="pair"><figure><button type="button" class="zoom" data-image="du-pickup.webp" data-caption="连续通道的岔口较少，移动时可以留意前方的敌人和道具。" aria-label="放大查看连续通道的岔口较少，移动时可以留意前方的敌人和道具。"><img width="1536" height="864" loading="lazy" decoding="async" src="du-pickup.webp" alt="连续通道的岔口较少，移动时可以留意前方的敌人和道具。"><span class="zoom-hint">查看大图</span></button><figcaption>连续通道的岔口较少，移动时可以留意前方的敌人和道具。</figcaption></figure>
+<figure><button type="button" class="zoom" data-image="du-hill.webp" data-caption="红色箭头标出低处的资源。高处能提前看见，拾取则需要离开掩体。" aria-label="放大查看红色箭头标出低处的资源。高处能提前看见，拾取则需要离开掩体。"><img width="1536" height="864" loading="lazy" decoding="async" src="du-hill.webp" alt="红色箭头标出低处的资源。高处能提前看见，拾取则需要离开掩体。"><span class="zoom-hint">查看大图</span></button><figcaption>红色箭头标出低处的资源。高处能提前看见，拾取则需要离开掩体。</figcaption></figure></div>
+    <p>重要道具常放在祭坛、王座或空地中央。远处的亮光给了玩家估算风险的时间。点位熟悉以后，我会把回到屋顶所需的时间也算进去，尤其是在下一轮结算前。</p>
+    <a class="watch-part" data-watch="du-pickup" href="du-pickup.mp4"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M10 7.8v8.4l6-4.2z" fill="currentColor" stroke="none"/></svg>回看资源路线</a>
+  </section>
+  <section id="ritual">
+    <p class="h-sign" lang="en">RITUAL GROUNDS</p>
+    <h2>仪式场的计分与据点争夺</h2>
+    <p>第二、第三阶段临近结算时，原本分散搜索的玩家会向仪式场集中。这里有两种追分方式，一种要求守住位置，另一种要求在场内赢下战斗。</p>
+    <div class="plate"><figure><button type="button" class="zoom" data-image="assets/dusk-ritual.webp" data-caption="赤石和黄金石对应两种计分倾向，同一时间只能持有一种。" aria-label="放大查看赤石和黄金石对应两种计分倾向，同一时间只能持有一种。"><img width="770" height="476" loading="lazy" decoding="async" src="assets/dusk-ritual.webp" alt="赤石和黄金石对应两种计分倾向，同一时间只能持有一种。"><span class="zoom-hint">查看大图</span></button><figcaption>赤石和黄金石对应两种计分倾向，同一时间只能持有一种。</figcaption></figure><div><h3>誓约之美德与剑之美德</h3><p>向誓柱起誓可以得分。一旦别人覆盖了誓约，原来的分数也会失去。黄金石提高誓约收益，适合留在点位附近防守。</p><p>赤石提高剑之美德的收益。追击时要留意仪式场边界，出了范围，即使击败对手也拿不到这部分积分。</p></div></div>
+    <figure><button type="button" class="zoom" data-image="assets/dusk-ritual-map.png" data-caption="三场不同位置的仪式场。誓柱之间留有距离，争夺区域被分散到几处空地。" aria-label="放大查看三场不同位置的仪式场。誓柱之间留有距离，争夺区域被分散到几处空地。"><img width="2560" height="1440" loading="lazy" decoding="async" src="assets/dusk-ritual-map.png" alt="三场不同位置的仪式场。誓柱之间留有距离，争夺区域被分散到几处空地。"><span class="zoom-hint">查看大图</span></button><figcaption>三场不同位置的仪式场。誓柱之间留有距离，争夺区域被分散到几处空地。</figcaption></figure>
+    <div class="two-ways"><div><h3>点位间距</h3><p>从第一根誓柱转移到第二根的时间，足够另一名玩家接近原来的点位。即使第二根柱子暂时无人看守，也很难一直把两份分数都留在自己手里。</p></div><div><h3>起誓时机</h3><p>靠近誓柱时要穿过一段开阔地，起誓动作还可能被打断。守方只需保留一条通向誓柱的攻击线，就能逼近点的对手先处理这条威胁。</p></div></div>
+    <a class="watch-part" data-watch="du-shrine" href="du-shrine.mp4"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M10 7.8v8.4l6-4.2z" fill="currentColor" stroke="none"/></svg>回看仪式场</a>
+  </section>
+  <section id="takeaways">
+    <p class="h-sign" lang="en">DESIGN STUDY</p>
+    <h2>誓柱间距与回防时间</h2>
+    <div class="plate"><figure><button type="button" class="zoom" data-image="du-shrine.webp" data-caption="争点实录。誓柱旁有箱体遮挡，柱前仍有一段暴露的操作空间。" aria-label="放大查看争点实录。誓柱旁有箱体遮挡，柱前仍有一段暴露的操作空间。"><img width="1536" height="864" loading="lazy" decoding="async" src="du-shrine.webp" alt="争点实录。誓柱旁有箱体遮挡，柱前仍有一段暴露的操作空间。"><span class="zoom-hint">查看大图</span></button><figcaption>争点实录。誓柱旁有箱体遮挡，柱前仍有一段暴露的操作空间。</figcaption></figure><div><h3>一人兼顾两个点的条件</h3><p>如果把两根誓柱摆得更近，一名守方就可能兼顾两个点。只要看见对手露头后还来得及从另一根柱子赶回并打断起誓，原本分开的两处争夺就会变成一处。</p></div></div>
+    <p>这组间距可以在白盒里做计时对照。保持掩体位置不变，逐步拉开两根誓柱的距离。攻方从离开最后一处掩体开始计时，直到起誓完成。守方从看见对手开始计时，直到进入能打断起誓的攻击范围。分别用地面冲刺和连续跳跃测试，就能看出屋顶捷径对回防时间的影响。</p>
+    <p>这也解释了平面图的局限。隔着一条街的两根柱子，可能被屋顶直线连通。看上去更近的两个点，反而可能因为一堵高墙，直到起誓快结束才看见对方。</p>
+    <p class="fig-note">依据个人网测记录、地图标注与视频稿整理。点位可能存在偏差，间距推演尚未做白盒计时。游戏名称、地图与画面归原权利方所有。</p>
+    <div class="h-actions"><a href="https://www.bilibili.com/video/BV1ZYx56TEiY/" target="_blank" rel="noopener" class="trial">B 站完整视频 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" aria-hidden="true"><path d="M5 19 19 5 M6 5h13v13"/></svg></a><a class="text-link" href="#play">回看片段</a></div>
+  </section>
+ </article>
+</div>
+<a class="next-project" href="overthrow.html"><span class="micro">下一件作品 · 独立 Demo</span><strong>OVERTHROW</strong></a>
 </main>
 <footer><span>© 2026 雷洋 / REX</span><a href="#top">返回顶部</a></footer>
 <dialog id="lightbox" aria-label="图片放大查看"><div class="lightbox-bar"><span id="imageCaption"></span><a id="originalImage" target="_blank" rel="noopener">打开原图</a><button id="closeImage" aria-label="关闭图片">关闭 ×</button></div><div class="lightbox-scroll"><img id="largeImage" alt=""></div></dialog><div class="toast" role="status" aria-live="polite" id="toast"></div>
 <script src="app.js?v=11"></script>
+<script src="hollow.js?v=14"></script>
 </body></html>
