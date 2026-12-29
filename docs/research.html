@@ -3,19 +3,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#101312">
-<meta name="description" content="雷洋的《王国之泪》设计笔记，分析风向跟随镜头对滑翔和弓箭战斗的影响。">
-<title>风之贤者能力改动分析 | 雷洋 REX</title>
+<meta name="description" content="雷洋 Rex 对《王国之泪》风之贤者能力的机制分析。比较角色朝向与镜头瞄准两种风向控制方案对滑翔、地形限制和制高点价值的影响。">
+<title>风之贤者 · 风向控制与关卡可达性 | 雷洋 REX</title>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=11"></head>
+<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="hollow.css?v=22">
+</head>
 <body id="top"><a class="skip" href="#main">跳转至内容</a>
 <header class="nav">
-  <a class="brand" href="index.html" aria-label="雷洋 Rex 首页">
+  <div class="identity"><a class="brand" href="index.html" aria-label="雷洋 Rex 首页">
     <svg aria-hidden="true" viewBox="0 0 46 36" width="46" height="36" fill="currentColor">
       <path d="M6 1h26l8 8v9l-7 7H23l13 10H24L11 24l1-6h17l3-3v-4l-3-3H5z"/>
       <path d="M4 12h8L8 35H0zM41 28h5l-1.2 7h-5z" fill="var(--signal)"/>
     </svg>
     <span>雷洋 <b>REX</b></span>
-  </a>
+  </a><span class="discipline">游戏关卡策划</span></div>
   <nav aria-label="主导航">
     <a href="index.html#work">作品</a>
     <a href="index.html#about">关于我</a>
@@ -23,20 +25,21 @@
     <a href="index.html#games">游戏经历</a>
     <a href="index.html#contact">联系</a>
   </nav>
+  <a class="cv" aria-label="下载简历（PDF）" title="下载简历（PDF）" href="assets/rex-resume.pdf?v=563f918ab2" download="雷洋-策划简历.pdf"><svg width="17" height="19" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 1h9l5 5v13H2zM11 1v5h5M5.5 10h7M5.5 14h5"/></svg>下载简历</a>
 </header>
 <main id="main" class="research-page">
   <a class="back-link" href="index.html#work">返回作品集</a>
   <span class="project-kind">设计笔记</span>
   <h1>《王国之泪》<br>风之贤者能力设计分析</h1>
-  <p class="lead">风向控制、滑翔操作与战斗平衡</p>
-  <div class="research-intro">本篇对比两种风向控制方案。原版以角色朝向为准，假设方案改用镜头朝向，并允许俯仰角影响风向。</div>
-  <article><h2>滑翔方向与镜头控制</h2><p>原版的风沿角色朝向水平吹出，观察落点与保持航向可以同时进行。镜头瞄准方案要求每次加速前重新校准视角，长距离滑翔中的操作次数会明显增加。</p>
+  <p class="lead">风向控制、垂直位移与制高点价值</p>
+  <div class="research-intro">原版能力沿角色朝向水平送风。备选方案以镜头朝向决定风向，并允许俯仰角改变垂直分量。以下对比两种输入方式对滑翔、地形通行与弓箭战斗的影响。</div>
+  <article><h2>滑翔航向与视角控制</h2><p>原版允许角色保持航向，同时转动镜头观察落点。改用镜头瞄准后，每次观察侧面目标，都需要在下一次加速前恢复原视角。长距离滑翔中，这一调整会随加速次数反复出现。</p>
 </article>
-  <article><h2>拾取误触与撤退操作</h2><p>拾取和发动能力共用 A 键，连续拾取时容易误触吹飞材料。镜头瞄准允许向地面释放，可能减少材料散落的范围。撤退时也能维持角色移动方向，单独瞄准身后的追兵。</p>
+  <article><h2>按键复用与撤退瞄准</h2><p>拾取与发动能力共用 A 键，连续拾取时可能误触并吹散材料。允许向下瞄准，可能缩小散落范围。若仅开放水平瞄准，角色也能在保持撤离方向的同时，将风吹向身后的追兵。</p>
 </article>
-  <article><h2>垂直位移与地形限制</h2><p>如果俯仰角也能控制风向，平地起飞就可能成为常规移动手段。我在游玩中记录的冷却时间约为 17 秒。按这个频率重复起飞，部分原本需要攀爬或绕行的地形就失去了限制作用。</p>
+  <article><h2>垂直位移与地形限制</h2><p>实机记录的技能冷却时间约为 17 秒。若向上瞄准可以从平地起飞，玩家便能周期性获得额外高度。部分需要攀爬或绕行的地形可能因此失去通行限制。</p>
 </article>
-  <article><h2>弓箭战斗与制高点价值</h2><p>空中按 ZR 瞄准可触发「子弹时间」。如果平地也能频繁起飞，玩家就能反复使用空中射击，争夺制高点的必要性随之降低。</p><p>设计建议是保留原版滑翔加速方式。镜头瞄准可先限制在水平方向，单独验证撤退时的操作收益，再评估垂直位移对关卡和战斗的影响。</p>
+  <article><h2>弓箭战斗与制高点价值</h2><p>空中按 ZR 瞄准可触发「子弹时间」。若角色能反复从平地起飞，空中射击对地形高差的依赖便会降低，争夺制高点的战术收益也会下降。</p><p>建议保留滑翔时的原有输入方式，先在地面状态测试水平瞄准，观察撤退时的转向次数与误触后果。垂直起飞应单独测试，重点记录可跳过的攀爬段和空中射击频率。</p>
 </article>
   <a class="solid-link" href="assets/ability-analysis.docx" download>下载完整分析文档</a>
 </main>

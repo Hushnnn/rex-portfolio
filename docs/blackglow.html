@@ -3,19 +3,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#101312">
-<meta name="description" content="雷火游戏制作人比赛团队作品 BLACK GLOW，展示玩法设计、角色动画与夜景布光。">
-<title>BLACK GLOW | 雷洋 REX</title>
+<meta name="description" content="雷火游戏制作人比赛团队作品 BLACK GLOW。雷洋 Rex 的玩法与角色动画设计，以及多层公寓的潜行路线、局部照明与线索布置。">
+<title>BLACK GLOW · 横版潜行与环境叙事 | 雷洋 REX</title>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=11"></head>
+<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="hollow.css?v=22">
+</head>
 <body id="top"><a class="skip" href="#main">跳转至内容</a>
 <header class="nav">
-  <a class="brand" href="index.html" aria-label="雷洋 Rex 首页">
+  <div class="identity"><a class="brand" href="index.html" aria-label="雷洋 Rex 首页">
     <svg aria-hidden="true" viewBox="0 0 46 36" width="46" height="36" fill="currentColor">
       <path d="M6 1h26l8 8v9l-7 7H23l13 10H24L11 24l1-6h17l3-3v-4l-3-3H5z"/>
       <path d="M4 12h8L8 35H0zM41 28h5l-1.2 7h-5z" fill="var(--signal)"/>
     </svg>
     <span>雷洋 <b>REX</b></span>
-  </a>
+  </a><span class="discipline">游戏关卡策划</span></div>
   <nav aria-label="主导航">
     <a href="index.html#work">作品</a>
     <a href="index.html#about">关于我</a>
@@ -23,30 +25,31 @@
     <a href="index.html#games">游戏经历</a>
     <a href="index.html#contact">联系</a>
   </nav>
+  <a class="cv" aria-label="下载简历（PDF）" title="下载简历（PDF）" href="assets/rex-resume.pdf?v=563f918ab2" download="雷洋-策划简历.pdf"><svg width="17" height="19" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 1h9l5 5v13H2zM11 1v5h5M5.5 10h7M5.5 14h5"/></svg>下载简历</a>
 </header>
 <main id="main">
-<section class="detail-hero"><img src="assets/blackglow-night-cover.png" alt="BLACK GLOW 项目封面" fetchpriority="high"><div class="detail-hero-shade"></div><div class="detail-title"><a class="back-link" href="index.html#work">返回作品集</a><span class="project-kind detail-kind">团队比赛 Demo</span><h1>BLACK GLOW</h1><p>雷火游戏制作人比赛团队作品，横版探索与环境叙事。</p></div>
+<section class="detail-hero"><img src="assets/blackglow-night-cover.png" alt="BLACK GLOW 项目封面" fetchpriority="high"><div class="detail-hero-shade"></div><div class="detail-title"><a class="back-link" href="index.html#work">返回作品集</a><span class="project-kind detail-kind">团队比赛 Demo</span><h1>BLACK GLOW</h1><p>雷火游戏制作人比赛团队作品，以多层街区为场景的 2D 横版潜行游戏。</p></div>
 </section>
-<div class="project-spec"><div><span>类型</span>横版探索</div><div><span>制作时间</span>2023.04 — 2023.05</div><div><span>个人职责</span>玩法、部分编程、角色美术与动画</div><div><span>团队协作</span>关卡布置与场景照明</div></div>
+<div class="project-spec"><div><span>类型</span>横版潜行与探索</div><div><span>制作时间</span>2023.04</div><div><span>个人职责</span>玩法设计、部分编程与角色动画</div><div><span>团队协作</span>关卡布置与灯光设计</div></div>
 <div class="detail-layout">
-<aside aria-label="项目章节"><a href="#overview">项目概述</a><a href="#video">演示视频</a><a href="#design">场景与灯光</a><a href="#gallery">实机截图</a><a href="index.html#contact">联系我</a></aside><div class="detail-body">
-<section id="overview"><h2>项目概述与个人分工</h2><p class="lead">《BLACK GLOW》以夜间公寓为主要场景，通过分散在各楼层的道具交代主角的经历。我负责玩法设计、部分编程、角色绘制与动画，参与关卡布置和灯光设计，并协调程序与美术的工作。</p><div class="download-row"><a class="solid-link" href="https://pan.baidu.com/s/1xq4NATIceBZ9LlaPHFvgkw?pwd=czjr" target="_blank" rel="noopener">获取游戏 Demo</a><span>百度网盘 · 提取码 czjr</span></div>
+<aside aria-label="项目章节"><a href="#overview">项目概述</a><a href="#video">实机演示</a><a href="#design">动线与照明</a><a href="#gallery">实机截图</a><a href="index.html#contact">联系我</a></aside><div class="detail-body">
+<section id="overview"><h2>潜行任务与个人职责</h2><p class="lead">故事发生在 20 世纪初的美国街区。主角需要穿越封锁街道，潜入敌方据点，并在公寓各层收集身世线索。集齐关键道具后解锁结局。</p><p>我负责玩法设计、部分编程、角色绘制与动画，参与关卡布置和灯光设计，协调程序与美术的工作。</p><div class="download-row"><a class="solid-link" href="https://pan.baidu.com/s/1xq4NATIceBZ9LlaPHFvgkw?pwd=czjr" target="_blank" rel="noopener">下载试玩版</a><span>百度网盘 · 提取码 czjr</span></div>
 </section>
 <section id="video"><h2>公寓探索实机片段</h2>
-<video controls playsinline preload="none" poster="assets/blackglow-night-cover.png"><source src="assets/blackglow-night.mp4" type="video/mp4">你的浏览器不支持视频播放。<a href="assets/blackglow-night.mp4">下载视频</a></video><p class="caption">夜间建筑探索 · 原视频 00:15—01:10</p>
+<video controls playsinline preload="none" poster="assets/blackglow-night-cover.png"><source src="assets/blackglow-night.mp4" type="video/mp4">当前浏览器不支持内嵌播放。<a href="assets/blackglow-night.mp4">下载视频</a></video><p class="caption">夜间公寓探索 · 原视频 00:15–01:10</p>
 </section>
-<section id="design"><h2>场景与灯光</h2>
-<article class="design-section"><h3>多层走廊与横版动线</h3><p>画面同时呈现多个楼层。相邻楼层的角色彼此可见，实际通路受楼板阻隔。楼梯位置决定了水平折返的距离。</p>
-<figure class=""><button class="zoom" data-image="assets/blackglow-balconies.jpg" data-caption="多层走廊 · 实机视频截帧" aria-label="放大查看：多层走廊 · 实机视频截帧"><img src="assets/blackglow-balconies.jpg" alt="多层走廊 · 实机视频截帧" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>多层走廊 · 实机视频截帧</figcaption></figure>
+<section id="design"><h2>楼层动线与局部照明</h2>
+<article class="design-section"><h3>多楼层同屏与折返距离</h3><p>横版镜头同时呈现相邻楼层。玩家可以提前观察上下层的角色与道具，但必须经楼梯换层。即使目标就在正上方，实际折返距离仍取决于楼梯与目标的水平间距。</p>
+<figure class=""><button class="zoom" data-image="assets/blackglow-balconies.jpg" data-caption="多层走廊 · 楼梯位置与跨层通路" aria-label="放大查看：多层走廊 · 楼梯位置与跨层通路"><img src="assets/blackglow-balconies.jpg" alt="多层走廊 · 楼梯位置与跨层通路" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>多层走廊 · 楼梯位置与跨层通路</figcaption></figure>
 </article>
-<article class="design-section"><h3>楼梯与出口照明</h3><p>各层的门窗与栏杆造型相近，容易混淆。我把局部暖光集中在门口、楼梯和楼层转换处，让这些位置在暗色背景中更明显。</p>
-<figure class=""><button class="zoom" data-image="assets/blackglow-courtyard.jpg" data-caption="建筑与光照 · 实机视频截帧" aria-label="放大查看：建筑与光照 · 实机视频截帧"><img src="assets/blackglow-courtyard.jpg" alt="建筑与光照 · 实机视频截帧" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>建筑与光照 · 实机视频截帧</figcaption></figure>
+<article class="design-section"><h3>楼梯口与出口识别</h3><p>公寓各层重复使用相似的门窗和栏杆。夜景照明将暖光集中在楼梯口、门洞与出口，保留走廊的暗部。多个楼层同时入镜时，局部明暗差异标明可换层的位置。</p>
+<figure class=""><button class="zoom" data-image="assets/blackglow-courtyard.jpg" data-caption="公寓夜景 · 门洞与楼梯口的局部照明" aria-label="放大查看：公寓夜景 · 门洞与楼梯口的局部照明"><img src="assets/blackglow-courtyard.jpg" alt="公寓夜景 · 门洞与楼梯口的局部照明" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>公寓夜景 · 门洞与楼梯口的局部照明</figcaption></figure>
 </article>
 </section>
 <section id="gallery"><h2>实机截图</h2><div class="gallery">
-<figure class=""><button class="zoom" data-image="assets/blackglow-night-cover.png" data-caption="夜间建筑 · 游戏实机画面" aria-label="放大查看：夜间建筑 · 游戏实机画面"><img src="assets/blackglow-night-cover.png" alt="夜间建筑 · 游戏实机画面" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>夜间建筑 · 游戏实机画面</figcaption></figure>
-<figure class=""><button class="zoom" data-image="assets/blackglow-traversal.jpg" data-caption="建筑间移动 · 实机视频截帧" aria-label="放大查看：建筑间移动 · 实机视频截帧"><img src="assets/blackglow-traversal.jpg" alt="建筑间移动 · 实机视频截帧" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>建筑间移动 · 实机视频截帧</figcaption></figure></div>
-</section></div></div><a class="next-project" href="hollow.html"><span class="micro">下一件作品 · 关卡白盒 Demo</span><strong>沉光谷地</strong></a>
+<figure class=""><button class="zoom" data-image="assets/blackglow-night-cover.png" data-caption="公寓外立面 · 多楼层同屏视角" aria-label="放大查看：公寓外立面 · 多楼层同屏视角"><img src="assets/blackglow-night-cover.png" alt="公寓外立面 · 多楼层同屏视角" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>公寓外立面 · 多楼层同屏视角</figcaption></figure>
+<figure class=""><button class="zoom" data-image="assets/blackglow-traversal.jpg" data-caption="街区通路 · 建筑间的横向移动" aria-label="放大查看：街区通路 · 建筑间的横向移动"><img src="assets/blackglow-traversal.jpg" alt="街区通路 · 建筑间的横向移动" loading="lazy"><span class="zoom-hint">查看大图</span></button><figcaption>街区通路 · 建筑间的横向移动</figcaption></figure></div>
+</section></div></div><a class="next-project" href="hollow.html"><span class="micro">下一项作品 · 关卡白盒 Demo</span><strong>沉光谷地</strong></a>
 </main>
 <footer><span>© 2026 雷洋 / REX</span><a href="#top">返回顶部</a></footer>
 <dialog id="lightbox" aria-label="图片放大查看"><div class="lightbox-bar"><span id="imageCaption"></span><a id="originalImage" target="_blank" rel="noopener">打开原图</a><button id="closeImage" aria-label="关闭图片">关闭 ×</button></div><div class="lightbox-scroll"><img id="largeImage" alt=""></div></dialog><div class="toast" role="status" aria-live="polite" id="toast"></div>

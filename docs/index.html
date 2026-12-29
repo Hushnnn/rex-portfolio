@@ -3,13 +3,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#101312">
-<meta name="description" content="雷洋 Rex 的关卡设计作品集。《沉光谷地》UE5 关卡白盒、独立游戏、地图拆解与 MMORPG 系统策划经历。">
-<title>游戏与关卡设计作品集 | 雷洋 REX</title>
+<meta name="description" content="雷洋 Rex 的关卡设计作品集。收录 UE5 原创关卡《沉光谷地》、史东薇尔城白盒复刻、开放世界区域原型与 MMORPG 系统策划经历。">
+<title>关卡设计作品集 | 雷洋 REX</title>
 <link rel="preload" href="assets/fonts/chakra-petch-latin-semibold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css?v=11">
 <link rel="stylesheet" href="games.css?v=19">
-<link rel="stylesheet" href="hollow.css?v=14">
+<link rel="stylesheet" href="hollow.css?v=22">
 </head>
 <body id="top" class="portfolio-home"><a class="skip" href="#main">跳转至内容</a>
 <header class="nav">
@@ -27,7 +27,7 @@
     <a href="#games">游戏经历</a>
     <a href="#contact">联系</a>
   </nav>
-  <a class="cv" href="assets/rex-resume.pdf?v=0f4f680a70" download="雷洋-个人简历-关卡策划.pdf"><svg width="17" height="19" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 1h9l5 5v13H2zM11 1v5h5M5.5 10h7M5.5 14h5"/></svg>下载简历</a>
+  <a class="cv" aria-label="下载简历（PDF）" title="下载简历（PDF）" href="assets/rex-resume.pdf?v=563f918ab2" download="雷洋-策划简历.pdf"><svg width="17" height="19" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 1h9l5 5v13H2zM11 1v5h5M5.5 10h7M5.5 14h5"/></svg>下载简历</a>
 </header>
 <main id="main">
 
@@ -40,7 +40,7 @@
   <div class="front-copy">
     <p class="h-sign" lang="en">Sunken Vale</p><h1>沉光谷地</h1>
     <p class="front-type">UE5 关卡白盒<span></span>第三人称动作解谜<span></span>20–30 分钟</p>
-    <p class="front-line">以中央广场为核心的宽线性关卡。<br>两条支路分别侧重近战和机关解谜。</p>
+    <p class="front-line">以绿宝石广场为枢纽的宽线性关卡。<br>近战与解谜两条支路可按任意顺序完成。</p>
     <div class="h-actions"><a class="solid-link" href="hollow.html">查看关卡设计</a><a class="trial" href="https://github.com/Hushnnn/Underground-Hollow/releases/tag/v1.1" target="_blank" rel="noopener"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M2 4.6l8-1.1v7.6H2zm9.5-1.4L22 1.7v9.4H11.5zM2 12.6h8v7.8l-8-1.1zm9.5 0H22v9.7l-10.5-1.6z"/></svg>下载试玩版<span>v1.1</span></a></div>
   </div>
   <div class="scene-strip" role="group" aria-label="切换沉光谷地场景" hidden>
@@ -57,7 +57,7 @@
       <div class="work-details">
         <div class="work-meta"><span class="project-kind">关卡白盒 Demo</span><span>Unreal Engine 5</span></div>
         <h3><a class="feature-link" href="hollow.html#play">沉光谷地 <small lang="en">Sunken Vale</small></a></h3>
-        <p>第三人称动作冒险游戏的宽线性关卡白盒，包含七个区域和两场首领战。关卡以钥匙收集为主线，结合近战、机关解谜和多层回环设计。</p>
+        <p>独立完成的 第三人称动作解谜关卡，包含七个区域和两场首领战。三把钥匙控制高塔入口，井前电梯缩短重试路线，地下河暗道通往初访时无法抵达的水洞高台。</p>
         <div class="feature-notes"><a href="hollow.html#play">6 段实机演示</a><a href="hollow.html#overview">路线图与设计文档</a></div>
       </div>
     </article>
@@ -66,15 +66,15 @@
       <div class="work-details">
         <div class="work-meta"><span class="project-kind">白盒拆解</span><span>UE5 · 约 60 小时</span></div>
         <h3>STORMVEIL</h3>
-        <p>复刻《艾尔登法环》史东薇尔城。用路径图和白盒实录对照仓库的门锁、接肢大厅的宝箱和塔底电梯。</p>
+        <p>在 UE5 中复刻《艾尔登法环》史东薇尔城。对照分层路径图与白盒实录，验证仓库的跨层锁钥关系、外墙的单向落差和塔底升降梯的解锁条件。</p>
       </div>
     </a>
     <a class="work-card" href="duskbloods.html">
       <div class="work-image"><img src="assets/dusk-cover.jpg" alt="《黄昏血族》网测版地图设计拆解 B 站视频封面" loading="lazy"></div>
       <div class="work-details">
-        <div class="work-meta"><span class="project-kind">拆解分析</span><span>网测版 · 关卡分析</span></div>
+        <div class="work-meta"><span class="project-kind">拆解分析</span><span>网络测试版 · PvPvE</span></div>
         <h3>THE DUSKBLOODS</h3>
-        <p>《黄昏血族》网测版地图拆解。结合我在洛安荣标注的资源点和誓柱，分析屋顶路线与仪式场争夺。</p>
+        <p>依据《黄昏血族》多局网测录像，标注洛安荣的高位通路和资源点。结合阶段淘汰规则，分析仪式场的誓柱间距、攻击视线与回防时间。</p>
       </div>
     </a>
     <a class="work-card" href="overthrow.html">
@@ -82,23 +82,23 @@
       <div class="work-details">
         <div class="work-meta"><span class="project-kind">独立 Demo</span><span>Unity · Aseprite</span></div>
         <h3>OVERTHROW</h3>
-        <p>独立开发的 2.5D 横版动作冒险游戏。用三维场景搭建旧日城，手绘像素角色和逐帧动画，设计了两种结局。</p>
+        <p>独立开发的 2.5D 横版动作冒险游戏。负责三维场景、像素角色与逐帧动画制作，实现近战、存档与双结局。主脑战以地面追击限制连续跳斩的落点。</p>
       </div>
     </a>
     <a class="work-card" href="forest.html">
       <div class="work-image"><img src="assets/forest-cover.webp" alt="山脚下的树林与高塔" loading="lazy"></div>
       <div class="work-details">
-        <div class="work-meta"><span class="project-kind">实验 Demo</span><span>弱引导 · 多路线探索</span></div>
+        <div class="work-meta"><span class="project-kind">实验 Demo</span><span>开放世界 · 区域设计</span></div>
         <h3>FOREST/PATHS</h3>
-        <p>开放式森林关卡原型。以地形遮挡、地标和收集物引导探索，设计了两条上山路线和相互关联的区域任务。</p>
+        <p>森林区域探索原型。山体遮挡控制高塔的显露时机，拾取物沿主路分布。两条上山路线在瞭望台汇合，清剿营地可解锁武器库，取得针对首领弱点的弓箭。</p>
       </div>
     </a>
     <a class="work-card" href="blackglow.html">
       <div class="work-image"><img src="assets/blackglow-night-cover.png" alt="夜间公寓的多层走廊与楼梯" loading="lazy"></div>
       <div class="work-details">
-        <div class="work-meta"><span class="project-kind">团队比赛 Demo</span><span>横版探索 · 团队协作</span></div>
+        <div class="work-meta"><span class="project-kind">团队比赛 Demo</span><span>2D 横版潜行 · 环境叙事</span></div>
         <h3>BLACK GLOW</h3>
-        <p>雷火游戏制作人比赛团队作品，采用横版多层空间设计。我负责玩法、角色美术与动画及部分程序，参与关卡布置和夜景照明。</p>
+        <p>雷火游戏制作人比赛团队作品。负责玩法设计、部分编程、角色绘制与动画，参与公寓的楼层布局和灯光设计。关键道具分散在各层，收集进度决定结局解锁。</p>
       </div>
     </a>
   </div>
@@ -109,53 +109,68 @@
     <h2 id="about-title">关于我</h2>
     <div class="portrait">
       <img src="rex-portrait.jpg" width="1109" height="1280" alt="雷洋的个人照片" loading="lazy">
-      <div><h3>雷洋 <span lang="en">REX</span></h3><p>现任乐享元游《青云诀之伏魔》系统策划，负责角色系统、战斗玩法及活动设计。</p></div>
+      <div><h3>雷洋 <span lang="en">REX</span></h3>
+        <p>乐享元游《青云诀之伏魔》系统策划<br>两年以上 MMORPG 研发经验</p>
+        <div class="profile-actions">
+          <a class="text-link about-resume-link" aria-label="下载个人简历（PDF）" href="assets/rex-resume.pdf?v=563f918ab2" download="雷洋-策划简历.pdf">下载简历 <span>PDF</span></a>
+          <a class="text-link" href="https://space.bilibili.com/3978392" target="_blank" rel="noopener noreferrer">B 站主页</a>
+        </div>
+      </div>
     </div>
-    <p>个人项目以动作冒险关卡为主。我习惯把同一张地图的俯视图和角色视角放在一起对照，检查支路入口、奖励和地标的可见范围。</p>
+    <p>我的个人作品以箱庭关卡和开放世界区域设计为主。制作<a href="hollow.html#loop">《沉光谷地》</a>时，我分别测试了首次探索和战败重试的路线。初次抵达井口需要穿过滚石坡，开启井前电梯后，从广场篝火出发就能直达井口。</p>
     <dl class="practice-list">
-      <div><dt>关卡设计</dt><dd>使用 Unreal Engine 5 和 Blender 搭建关卡白盒，结合俯视图与实机测试调整动线、视线引导和交互尺度。</dd></div>
-      <div><dt>玩法原型</dt><dd>用 UE 蓝图和 Unity 实现战斗与机关原型，用 Figma 制作界面交互原型。</dd></div>
-      <div><dt>策划工具</dt><dd>熟练使用 Vibe Coding，借助 Codex 编写玩法说明、批量配置策划表和核对触发条件。持续跟进游戏开发新工具，在项目中验证实际用途。</dd></div>
+      <div><dt>箱庭关卡</dt><dd>在分层动线图上标注锁钥关系、单向落差与跨区捷径。用 Blender 制作白盒模型，在 UE5 中校验通行尺度、跳跃落点与视线遮挡。</dd></div>
+      <div><dt>开放世界</dt><dd>根据地形与视域布置兴趣点（POI）。在<a href="forest.html#design">森林区域原型</a>中，以瞭望台为观察点，安排营地、补给点与首领的位置，用任务奖励串联探索路线。</dd></div>
+      <div><dt>玩法原型</dt><dd>使用 UE 蓝图实现机关联动、重试与首领战逻辑。在 Unity 中开发横版战斗与存档系统，用 Aseprite 制作角色逐帧动画。</dd></div>
+      <div><dt>策划工具</dt><dd>通过 Vibe Coding 将常用的关卡拆解方法整理为 Codex 技能，辅助梳理机关规则、批量配置策划表和校验触发条件。</dd></div>
     </dl>
-    <a class="text-link about-resume-link" href="assets/rex-resume.pdf?v=0f4f680a70" download="雷洋-个人简历-关卡策划.pdf">下载个人简历 <span>PDF</span></a>
   </div>
   <div id="experience" class="experience">
-    <h2 class="timeline-title">工作与教育经历</h2>
+    <h2 class="timeline-title">个人履历</h2>
     <article class="current-role">
       <header class="current-role-header">
         <span class="experience-date">2024.09 — 至今</span>
         <h3>乐享元游</h3>
-        <p class="experience-role">系统策划 ·《青云诀之伏魔》</p>
+        <p class="experience-role">系统策划 ·《青云诀之伏魔》· 仙侠 MMORPG</p>
       </header>
       <dl class="experience-responsibilities">
         <div>
-          <dt>系统与战斗</dt>
-          <dd>负责仙魔双职业系统的方案设计与开发跟进。参与关卡设计和战斗调优，结合竞品分析提出玩法扩展与战斗表现优化方案。</dd>
+          <dt>战场副本</dt>
+          <dd>负责仙魔双职业系统的方案设计与开发跟进。后续设计的战场副本「仙魔大战」采用 64 对 64 的公会对抗（GvG）模式。</dd>
+        </div>
+        <div>
+          <dt>关卡与战斗</dt>
+          <dd>参与关卡、战斗与副本玩法设计。对比同类产品的战斗表现，提出优化方案并跟进实机调优。</dd>
         </div>
         <div>
           <dt>活动玩法</dt>
-          <dd>负责秦始皇陵文创联动的活动与玩法设计，以及节日、日常运营活动策划。参与制作的文创联动活动获公司内部奖项。</dd>
+          <dd>负责秦始皇陵文创联动的玩法设计，以及节日和日常运营活动策划。该联动活动获公司内部奖项。</dd>
         </div>
         <div>
-          <dt>版本协作</dt>
-          <dd>担任功能小组组长，协调程序、美术的需求确认与开发排期，统筹多个海外版本的功能本地化。</dd>
+          <dt>项目协作</dt>
+          <dd>担任功能小组组长，与程序、美术确认功能需求和开发排期，统筹多个海外版本的功能本地化。</dd>
         </div>
         <div class="ai-workflow">
           <dt>策划流程</dt>
-          <dd>推动生成式 AI 在项目组策划流程中的应用，制定 Figma 交互原型和策划案的制作规范。</dd>
+          <dd>制定 Figma 交互原型和策划案的制作规范，明确页面跳转条件与控件状态。跟进生成式 AI 工具的更新，推动项目组将其用于策划文档编写和开发协作。</dd>
         </div>
       </dl>
     </article>
     <div class="experience-history">
       <article>
+        <span class="experience-date">2026.11 — 2026.12</span>
+        <h3><a href="hollow.html">沉光谷地</a></h3>
+        <p class="experience-role">原创关卡 · UE5 动作解谜</p>
+      </article>
+      <article>
         <span class="experience-date">2024.03 — 2024.05</span>
         <h3><a href="overthrow.html">OVERTHROW</a></h3>
-        <p class="experience-role">独立开发 · 2.5D 动作冒险</p>
+        <p class="experience-role">独立开发 · 2.5D 横版动作冒险</p>
       </article>
       <article>
         <span class="experience-date">2020 — 2024</span>
         <h3>浙江理工大学</h3>
-        <p class="experience-role">数字媒体艺术 · 本科</p>
+        <p class="experience-role">数字媒体艺术 · 本科 / 学士</p>
       </article>
     </div>
   </div>
@@ -164,12 +179,12 @@
 <section id="games" class="gaming gaming-gallery">
   <div class="section-heading"><h2>游戏经历</h2><span lang="en">PLAY HISTORY</span></div>
   <div class="gaming-intro">
-    <p>我玩得最多的是动作冒险和地图探索类游戏。《耻辱 2》的多入口潜入、《黑暗之魂》系列和《明末：渊虚之羽》的立体回环，以及《密特罗德》的能力解锁，都是我做关卡时常参考的设计。</p>
+    <p>单机游戏累计超过 7,000 小时，偏好动作冒险与地图探索。我在《耻辱 2》中比较不同潜入路线的暴露风险，在《黑暗之魂》系列和《明末：渊虚之羽》中对照捷径开通前后的折返距离，也会记录《密特罗德》中新能力解锁后的回访路线。</p>
     <a class="text-link" href="stormveil.html">阅读史东薇尔城拆解</a>
   </div>
   <div class="collection-heading"><h3>重点游戏</h3></div>
 <div class="focus-games">
-<article class="focus-game"><div class="focus-poster"><img src="assets/game-metroid.jpg" alt="密特罗德 游戏封面" width="736" height="1104" loading="lazy"></div><div class="focus-info"><h4>密特罗德</h4><p class="focus-subtitle">究极 1 · 复刻版</p><span class="focus-en">METROID PRIME</span><div class="focus-record"><strong><small>约</small> 30<small> h</small></strong></div><p class="focus-tags">第一人称探索与能力解锁</p></div>
+<article class="focus-game"><div class="focus-poster"><img src="assets/game-metroid.jpg" alt="密特罗德 游戏封面" width="736" height="1104" loading="lazy"></div><div class="focus-info"><h4>密特罗德</h4><p class="focus-subtitle">究极 1 · 复刻版</p><span class="focus-en">METROID PRIME</span><div class="focus-record"><strong><small>约</small> 30<small> h</small></strong></div><p class="focus-tags">第一人称探索与能力门槛</p></div>
 </article>
 <article class="focus-game">
   <a class="focus-poster store-cover" href="https://www.nintendo.com/us/store/products/metroid-dread-switch/" target="_blank" rel="noopener" aria-label="密特罗德：生存恐惧 官方游戏页面（新标签页）">
@@ -179,23 +194,23 @@
     <h4>密特罗德</h4><p class="focus-subtitle">生存恐惧</p>
     <span class="focus-en" lang="en">METROID DREAD</span>
     <div class="focus-record"><strong><small>约</small> 20<small> h</small></strong></div>
-    <p class="focus-tags">2D 地图探索与能力解锁</p>
+    <p class="focus-tags">能力解锁与区域回访</p>
   </div>
 </article>
-<article class="focus-game"><div class="focus-poster"><img src="assets/game-wuthering-waves.jpg" alt="鸣潮 游戏封面" width="640" height="860" loading="lazy"></div><div class="focus-info"><h4>鸣潮</h4><span class="focus-en">WUTHERING WAVES</span><div class="focus-record"><span class="focus-record-label">在线游戏</span></div><p class="focus-tags">开放世界探索与动作战斗</p></div>
+<article class="focus-game"><div class="focus-poster"><img src="assets/game-wuthering-waves.jpg" alt="鸣潮 游戏封面" width="640" height="860" loading="lazy"></div><div class="focus-info"><h4>鸣潮</h4><span class="focus-en">WUTHERING WAVES</span><div class="focus-record"><span class="focus-record-label">在线游戏</span></div><p class="focus-tags">大世界移动与战斗衔接</p></div>
 </article>
-<article class="focus-game"><div class="focus-poster"><img src="assets/game-endfield.jpg" alt="明日方舟：终末地 游戏封面" width="528" height="704" loading="lazy"></div><div class="focus-info"><h4>明日方舟：终末地</h4><span class="focus-en">ARKNIGHTS: ENDFIELD</span><div class="focus-record"><span class="focus-record-label">在线游戏</span></div><p class="focus-tags">区域探索与据点建设</p></div>
+<article class="focus-game"><div class="focus-poster"><img src="assets/game-endfield.jpg" alt="明日方舟：终末地 游戏封面" width="528" height="704" loading="lazy"></div><div class="focus-info"><h4>明日方舟：终末地</h4><span class="focus-en">ARKNIGHTS: ENDFIELD</span><div class="focus-record"><span class="focus-record-label">在线游戏</span></div><p class="focus-tags">资源分布与据点建设</p></div>
 </article>
 </div>
 <div class="collection-heading shelf-heading" id="action-games"><h3>动作与探索</h3></div>
 <div class="game-shelf history-library">
-<article class="shelf-game"><div class="shelf-cover"><img src="assets/game-elden-ring.jpg" alt="艾尔登法环 游戏封面" width="500" height="750" loading="lazy"></div><div class="shelf-info"><span class="shelf-en">ELDEN RING</span><h4>艾尔登法环</h4><div class="shelf-hours"><strong>284<small> h</small></strong></div><p>开放世界 / 箱庭探索</p></div>
+<article class="shelf-game"><div class="shelf-cover"><img src="assets/game-elden-ring.jpg" alt="艾尔登法环 游戏封面" width="500" height="750" loading="lazy"></div><div class="shelf-info"><span class="shelf-en">ELDEN RING</span><h4>艾尔登法环</h4><div class="shelf-hours"><strong>284<small> h</small></strong></div><p>箱庭探索 / 入口与遭遇配置</p></div>
 </article>
-<article class="shelf-game"><div class="shelf-cover"><img src="assets/game-dark-souls-3.jpg" alt="黑暗之魂 3 游戏封面" width="720" height="1080" loading="lazy"></div><div class="shelf-info"><span class="shelf-en">DARK SOULS III</span><h4>黑暗之魂 3</h4><div class="shelf-hours"><strong>78.2<small> h</small></strong></div><p>箱庭探索 / 近战节奏</p></div>
+<article class="shelf-game"><div class="shelf-cover"><img src="assets/game-dark-souls-3.jpg" alt="黑暗之魂 3 游戏封面" width="720" height="1080" loading="lazy"></div><div class="shelf-info"><span class="shelf-en">DARK SOULS III</span><h4>黑暗之魂 3</h4><div class="shelf-hours"><strong>78.2<small> h</small></strong></div><p>篝火布局 / 重试成本</p></div>
 </article>
-<article class="shelf-game"><div class="shelf-cover"><img src="assets/game-dark-souls.jpg" alt="黑暗之魂：重制版 游戏封面" width="600" height="849" loading="lazy"></div><div class="shelf-info"><span class="shelf-en">DARK SOULS</span><h4>黑暗之魂：重制版</h4><div class="shelf-hours"><strong>34.6<small> h</small></strong></div><p>立体地图 / 捷径回环</p></div>
+<article class="shelf-game"><div class="shelf-cover"><img src="assets/game-dark-souls.jpg" alt="黑暗之魂：重制版 游戏封面" width="600" height="849" loading="lazy"></div><div class="shelf-info"><span class="shelf-en">DARK SOULS</span><h4>黑暗之魂：重制版</h4><div class="shelf-hours"><strong>34.6<small> h</small></strong></div><p>枢纽布局 / 跨区捷径</p></div>
 </article>
-<article class="shelf-game"><div class="shelf-cover"><img src="assets/game-sekiro.jpg" alt="只狼：影逝二度 游戏封面" width="736" height="1049" loading="lazy"></div><div class="shelf-info"><span class="shelf-en">SEKIRO</span><h4>只狼：影逝二度</h4><div class="shelf-hours"><strong>64.5<small> h</small></strong></div><p>垂直探索 / 攻防节奏</p></div>
+<article class="shelf-game"><div class="shelf-cover"><img src="assets/game-sekiro.jpg" alt="只狼：影逝二度 游戏封面" width="736" height="1049" loading="lazy"></div><div class="shelf-info"><span class="shelf-en">SEKIRO</span><h4>只狼：影逝二度</h4><div class="shelf-hours"><strong>64.5<small> h</small></strong></div><p>钩绳落点 / 潜行路线</p></div>
 </article>
 <article class="shelf-game">
         <a class="shelf-cover store-cover" href="https://store.steampowered.com/app/2277560/"
@@ -206,7 +221,7 @@
           <span class="shelf-en" lang="en">WUCHANG: FALLEN FEATHERS</span>
           <h4>明末：渊虚之羽</h4>
           <div class="shelf-hours"><strong><small>约</small> 50<small> h</small></strong></div>
-          <p>岔路探索 / 捷径</p>
+          <p>单向门 / 垂直回环</p>
         </div>
       </article>
 <article class="shelf-game">
@@ -218,7 +233,7 @@
           <span class="shelf-en" lang="en">PHANTOM BLADE ZERO</span>
           <h4>影之刃零</h4>
           <div class="shelf-hours"><strong><small>约</small> 40<small> h</small></strong></div>
-          <p>悲泣溪谷 / 上下层路线</p>
+          <p>高差视野 / 落点可达性</p>
         </div>
       </article>
 <article class="shelf-game">
@@ -229,7 +244,7 @@
           <span class="shelf-en" lang="en">QUEEN’S DOMAIN</span>
           <h4>女王魔域</h4>
           <div class="shelf-hours"><strong><small>约</small> 30<small> h</small></strong></div>
-          <p>第一人称探索 / 能力解锁</p>
+          <p>空中冲刺 / 跨区回访</p>
         </div>
       </article>
 <article class="shelf-game">
@@ -240,21 +255,21 @@
           <span class="shelf-en" lang="en">OCARINA OF TIME · REMAKE</span>
           <h4>塞尔达传说：时之笛 重制版</h4>
           <div class="shelf-hours"><strong><small>约</small> 30<small> h</small></strong></div>
-          <p>迷宫探索 / 时间与解谜</p>
+          <p>迷宫锁钥 / 跨时空回访</p>
         </div>
       </article>
-<article class="shelf-game"><div class="shelf-cover"><img src="assets/game-zelda-totk.jpg" alt="塞尔达传说：王国之泪 游戏封面" width="736" height="980" loading="lazy"></div><div class="shelf-info"><span class="shelf-en">TEARS OF THE KINGDOM</span><h4>塞尔达传说：王国之泪</h4><div class="shelf-hours"><strong>74<small> h</small></strong></div><p>自由探索 / 空间交互</p></div>
+<article class="shelf-game"><div class="shelf-cover"><img src="assets/game-zelda-totk.jpg" alt="塞尔达传说：王国之泪 游戏封面" width="736" height="980" loading="lazy"></div><div class="shelf-info"><span class="shelf-en">TEARS OF THE KINGDOM</span><h4>塞尔达传说：王国之泪</h4><div class="shelf-hours"><strong>74<small> h</small></strong></div><p>滑翔控制 / 垂直位移</p></div>
 </article>
 <article class="shelf-game">
         <a class="shelf-cover store-cover" href="https://store.steampowered.com/app/403640/"
-               target="_blank" rel="noopener" aria-label="耻辱 2的官方商店封面（新标签页）">
-              <img src="assets/game-dishonored-2.jpg" alt="耻辱 2封面" width="600" height="900" loading="lazy">
+               target="_blank" rel="noopener" aria-label="耻辱 2 的官方商店封面（新标签页）">
+              <img src="assets/game-dishonored-2.jpg" alt="耻辱 2 封面" width="600" height="900" loading="lazy">
             </a>
         <div class="shelf-info">
           <span class="shelf-en" lang="en">DISHONORED 2</span>
           <h4>耻辱 2</h4>
           <div class="shelf-hours"><strong><small>约</small> 30<small> h</small></strong></div>
-          <p>潜入 / 多入口关卡</p>
+          <p>多入口潜入 / 视线遮挡</p>
         </div>
       </article>
 <article class="shelf-game">
@@ -265,10 +280,10 @@
           <span class="shelf-en" lang="en">CYBERPUNK 2077</span>
           <h4>赛博朋克 2077</h4>
           <div class="shelf-hours"><strong><small>约</small> 150<small> h</small></strong></div>
-          <p>开放世界 / 多路线任务</p>
+          <p>任务分支 / 潜入与撤离</p>
         </div>
       </article>
-<article class="shelf-game"><div class="shelf-cover"><img src="assets/game-nightreign.jpg" alt="艾尔登法环 黑夜君临 游戏封面" width="736" height="1104" loading="lazy"></div><div class="shelf-info"><span class="shelf-en">NIGHTREIGN</span><h4>艾尔登法环 黑夜君临</h4><div class="shelf-hours"><strong>333.1<small> h</small></strong></div><p>动作战斗 / 多人协作</p></div>
+<article class="shelf-game"><div class="shelf-cover"><img src="assets/game-nightreign.jpg" alt="艾尔登法环 黑夜君临 游戏封面" width="736" height="1104" loading="lazy"></div><div class="shelf-info"><span class="shelf-en">NIGHTREIGN</span><h4>艾尔登法环 黑夜君临</h4><div class="shelf-hours"><strong>333.1<small> h</small></strong></div><p>小队转移 / 首领挑战顺序</p></div>
 </article>
 </div>
 <div class="game-list-grid"><div class="game-list"><span class="micro accent">ACTION / COMBAT</span><h3>动作与战斗</h3><ul><li><span>怪物猎人：世界</span><span class="record-hours">350.6<small> h</small></span></li><li><span>怪物猎人：崛起</span><span class="record-hours">179<small> h</small></span></li><li><span>怪物猎人：荒野</span><span class="record-hours">73.8<small> h</small></span></li><li><span>尼尔：机械纪元</span><span class="record-hours">59.4<small> h</small></span></li><li><span>战神</span><span class="record-hours">46.8<small> h</small></span></li><li><span>黑神话：悟空</span><span class="record-hours">45.7<small> h</small></span></li></ul></div><div class="game-list"><span class="micro accent">EXPLORATION / LEVELS</span><h3>地图与解谜</h3><ul><li><span>神之天平</span><span class="record-hours">59<small> h</small></span></li><li><span>星际拓荒</span><span class="record-hours">45.8<small> h</small></span></li><li><span>空洞骑士：丝之歌</span><span class="record-hours">38<small> h</small></span></li><li><span>生化危机 4 重制版</span><span class="record-hours">37<small> h</small></span></li><li><span>超级马力欧创作家 2</span><span class="record-hours">28<small> h</small></span></li></ul></div></div>
@@ -277,13 +292,13 @@
       <div class="online-pair">
         <article class="online-game">
           <a class="online-cover store-cover" href="https://store.steampowered.com/app/39210/"
-               target="_blank" rel="noopener" aria-label="最终幻想 XIV的官方商店封面（新标签页）">
-              <img src="assets/game-ff14.jpg" alt="最终幻想 XIV封面" width="600" height="900" loading="lazy">
+               target="_blank" rel="noopener" aria-label="最终幻想 XIV 的官方商店封面（新标签页）">
+              <img src="assets/game-ff14.jpg" alt="最终幻想 XIV 封面" width="600" height="900" loading="lazy">
             </a>
           <div><span class="shelf-en" lang="en">FINAL FANTASY XIV ONLINE</span>
             <h4>最终幻想 XIV <small>FF14</small></h4>
             <div class="online-hours">2 年以上</div>
-            <p>大型多人在线角色扮演</p>
+            <p>团队副本 / 首领转阶段</p>
           </div>
         </article>
         <article class="online-game">
@@ -293,7 +308,7 @@
             </a>
           <div><span class="shelf-en" lang="en">APEX LEGENDS</span>
             <h4>Apex 英雄</h4>
-            <div class="online-hours">790.4 <small>h</small></div><p>小队竞技 / 最高段位大师</p>
+            <div class="online-hours">790.4 <small>h</small></div><p>小队转移 / 最高段位大师</p>
           </div>
         </article>
         <article class="online-game">
@@ -303,7 +318,7 @@
           <div><span class="shelf-en" lang="en">HELLDIVERS 2</span>
             <h4>地狱潜兵 2</h4>
             <div class="online-hours"><small>约</small> 100 <small>h</small></div>
-            <p>小队协作 / 任务目标</p>
+            <p>任务分配 / 补给与撤离</p>
           </div>
         </article>
       </div>
